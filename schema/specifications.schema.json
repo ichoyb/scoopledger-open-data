@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ScoopLedger Open Specifications Dataset",
+  "type": "object",
+  "required": [
+    "dataset",
+    "version",
+    "as_of",
+    "license",
+    "source",
+    "counts",
+    "specifications"
+  ],
+  "properties": {
+    "dataset": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "license": {
+      "type": "string",
+      "const": "CC-BY-4.0"
+    },
+    "source": {
+      "type": "string",
+      "format": "uri"
+    },
+    "counts": {
+      "type": "object"
+    },
+    "specifications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "spec_id",
+          "brand",
+          "brand_slug",
+          "product_line",
+          "label_name",
+          "category",
+          "kind",
+          "net_content",
+          "label_facts",
+          "certifications",
+          "scoopledger_brand_url"
+        ],
+        "properties": {
+          "spec_id": {
+            "type": "string"
+          },
+          "brand": {
+            "type": "string"
+          },
+          "brand_slug": {
+            "type": "string"
+          },
+          "product_line": {
+            "type": "string"
+          },
+          "label_name": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "creatine",
+              "protein"
+            ]
+          },
+          "kind": {
+            "type": "string"
+          },
+          "net_content": {
+            "type": "string"
+          },
+          "scoopledger_brand_url": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4205 @@
+{
+  "dataset": "ScoopLedger Sports Nutrition Label & Official Certification Dataset",
+  "version": "1.0.0",
+  "as_of": "2026-12-15",
+  "license": "CC-BY-4.0",
+  "source": "https://scoopledger.com/",
+  "methodology_url": "https://scoopledger.com/methodology/",
+  "audit_url": "https://scoopledger.com/audit/",
+  "counts": {
+    "specifications": 89,
+    "brands": 35,
+    "creatine_specifications": 43,
+    "protein_specifications": 46,
+    "certified_specifications": 38,
+    "nsf_certified_for_sport": 17,
+    "informed_sport": 21,
+    "usp_verified": 0
+  },
+  "disclaimer": "Label facts and dated public registry lookups only. No prices, ratings, affiliate links, or health claims. Nothing here is medical advice.",
+  "specifications": [
+    {
+      "spec_id": "ascent-clean-creatine-225g",
+      "brand": "Ascent",
+      "brand_slug": "ascent",
+      "product_line": "Ascent Clean Creatine",
+      "label_name": "Clean Creatine, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "225 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 45,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 45.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.ascentprotein.com/products/creatine?variant=42960292118703",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Ascent",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Ascent"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-12-15",
+          "search_term": null,
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/ascent/clean-creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Ascent",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Ascent"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/ascent/"
+    },
+    {
+      "spec_id": "bpn-creatine-powder-150g",
+      "brand": "BPN",
+      "brand_slug": "bpn",
+      "product_line": "BPN Creatine Monohydrate",
+      "label_name": "Creatine Monohydrate, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "150 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 30,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 30.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.bareperformancenutrition.com/products/creatine-monohydrate",
+        "checked_on": "2026-12-06"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1635096"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/bpn/"
+    },
+    {
+      "spec_id": "bpn-creatine-powder-300g",
+      "brand": "BPN",
+      "brand_slug": "bpn",
+      "product_line": "BPN Creatine Monohydrate",
+      "label_name": "Creatine Monohydrate, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "300 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 60,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 60.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/255867",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1635096"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/bpn/"
+    },
+    {
+      "spec_id": "klean-athlete-creatine-powder-315g",
+      "brand": "Klean Athlete",
+      "brand_slug": "klean-athlete",
+      "product_line": "Klean Creatine",
+      "label_name": "Klean Creatine, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "315 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 60,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 60.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.kleanathlete.com/klean-creatine.html",
+        "checked_on": "2026-12-11"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-12-11",
+          "search_term": null,
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1780369"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Klean Athlete",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Klean%20Athlete"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Klean",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Klean"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/klean-athlete/"
+    },
+    {
+      "spec_id": "klean-athlete-isolate-446g",
+      "brand": "Klean Athlete",
+      "brand_slug": "klean-athlete",
+      "product_line": "Klean Isolate",
+      "label_name": "Klean Isolate, Unflavored",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "446 g",
+      "label_facts": {
+        "active_grams_per_serving": 20.0,
+        "serving_size_grams": 22.3,
+        "servings_per_container": null,
+        "net_weight_grams": 446.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 16.0,
+        "protein_percent": 89.7,
+        "non_protein_grams_per_serving": 2.3,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://www.kleanathlete.com/klean-isolate-pouch-us.html",
+        "checked_on": "2026-12-11"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-12-11",
+          "search_term": null,
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=822017"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Klean Athlete",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Klean%20Athlete"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Klean",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Klean"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/klean-athlete/"
+    },
+    {
+      "spec_id": "momentous-creatine-powder-450g",
+      "brand": "Momentous",
+      "brand_slug": "momentous",
+      "product_line": "Momentous Creatine",
+      "label_name": "Creatine, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "450 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 90,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 90.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.livemomentous.com/products/creatine-monohydrate",
+        "checked_on": "2026-12-11"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-12-11",
+          "search_term": null,
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1756219"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Momentous",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Momentous"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Momentous",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Momentous"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/momentous/"
+    },
+    {
+      "spec_id": "momentous-whey-isolate-590g",
+      "brand": "Momentous",
+      "brand_slug": "momentous",
+      "product_line": "Momentous Whey Protein Isolate",
+      "label_name": "Whey Protein Isolate, Unflavored",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "590 g",
+      "label_facts": {
+        "active_grams_per_serving": 20.0,
+        "serving_size_grams": 23.7,
+        "servings_per_container": null,
+        "net_weight_grams": 590.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 19.9,
+        "protein_percent": 84.4,
+        "non_protein_grams_per_serving": 3.7,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": true,
+        "source_url": "https://www.livemomentous.com/products/essential-whey-protein",
+        "checked_on": "2026-12-11"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-12-11",
+          "search_term": null,
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1518123"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Momentous",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Momentous"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Momentous",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Momentous"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/momentous/"
+    },
+    {
+      "spec_id": "now-sports-creatine-powder-1000g",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Creatine Monohydrate",
+      "label_name": "Sports Creatine Monohydrate",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "1000 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 200,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 200.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/205188",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-creatine-monohydrate-powder"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "now-sports-creatine-powder-227g",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Creatine Monohydrate",
+      "label_name": "Sports Creatine Monohydrate",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "227 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 45,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 45.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/205180",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-creatine-monohydrate-powder"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "now-sports-creatine-powder-600g",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Creatine Monohydrate",
+      "label_name": "Sports Creatine Monohydrate",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "600 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 120,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 120.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/277480",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-creatine-monohydrate-powder"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "now-sports-whey-isolate-544g",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Whey Protein Isolate",
+      "label_name": "Sports Whey Protein Isolate, Unflavored",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "1.2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 28.0,
+        "servings_per_container": null,
+        "net_weight_grams": 544.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 19.4,
+        "protein_percent": 89.3,
+        "non_protein_grams_per_serving": 3.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://dsld.od.nih.gov/label/205467",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Foods",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=NOW+Foods"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Sports",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-whey-protein-isolate"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "sports-research-creatine-powder-1000g",
+      "brand": "Sports Research",
+      "brand_slug": "sports-research",
+      "product_line": "Sports Research Creatine Monohydrate",
+      "label_name": "Creatine Monohydrate, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "1000 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 200,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 200.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.sportsresearch.com/products/creatine-monohydrate",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/sports-research/creatine-monohydrate"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/sports-research/"
+    },
+    {
+      "spec_id": "sports-research-creatine-powder-300g",
+      "brand": "Sports Research",
+      "brand_slug": "sports-research",
+      "product_line": "Sports Research Creatine Monohydrate",
+      "label_name": "Creatine Monohydrate, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "300 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 60,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 60.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.sportsresearch.com/products/creatine-monohydrate",
+        "checked_on": "2026-12-06"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/sports-research/creatine-monohydrate"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/sports-research/"
+    },
+    {
+      "spec_id": "sports-research-creatine-powder-500g",
+      "brand": "Sports Research",
+      "brand_slug": "sports-research",
+      "product_line": "Sports Research Creatine Monohydrate",
+      "label_name": "Creatine Monohydrate, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "500 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 100,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 100.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.sportsresearch.com/products/creatine-monohydrate",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/sports-research/creatine-monohydrate"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/sports-research/"
+    },
+    {
+      "spec_id": "steelfit-creatine-powder-500g",
+      "brand": "SteelFit",
+      "brand_slug": "steelfit",
+      "product_line": "SteelFit Creatine Monohydrate",
+      "label_name": "Creatine Monohydrate, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "500 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 100,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 100.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://steelfitusa.com/products/creatine-monohydrate",
+        "checked_on": "2026-12-06"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/steelfit/creatine-monohydrate"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/steelfit/"
+    },
+    {
+      "spec_id": "thorne-creatine-30-stick",
+      "brand": "Thorne",
+      "brand_slug": "thorne",
+      "product_line": "Thorne Creatine",
+      "label_name": "Creatine",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "30 stick packs",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 30,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 30.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/336362",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1663109"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/thorne/"
+    },
+    {
+      "spec_id": "thorne-creatine-450g",
+      "brand": "Thorne",
+      "brand_slug": "thorne",
+      "product_line": "Thorne Creatine",
+      "label_name": "Creatine",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "450 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 90,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 90.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/270771",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1495542"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/thorne/"
+    },
+    {
+      "spec_id": "thorne-creatine-900g",
+      "brand": "Thorne",
+      "brand_slug": "thorne",
+      "product_line": "Thorne Creatine",
+      "label_name": "Creatine",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "900 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 180,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 180.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/336326",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1495542"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/thorne/"
+    },
+    {
+      "spec_id": "thorne-whey-isolate-14-packets",
+      "brand": "Thorne",
+      "brand_slug": "thorne",
+      "product_line": "Thorne Whey Protein Isolate",
+      "label_name": "Whey Protein Isolate, Chocolate",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "14 packets",
+      "label_facts": {
+        "active_grams_per_serving": 21.0,
+        "serving_size_grams": 30.2,
+        "servings_per_container": null,
+        "net_weight_grams": 422.8,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 11.8,
+        "protein_percent": 69.5,
+        "non_protein_grams_per_serving": 9.2,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://www.thorne.com/products/dp/whey-protein-isolate-chocolate",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1513727"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Thorne",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Thorne"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/thorne/"
+    },
+    {
+      "spec_id": "thorne-whey-isolate-906g",
+      "brand": "Thorne",
+      "brand_slug": "thorne",
+      "product_line": "Thorne Whey Protein Isolate",
+      "label_name": "Whey Protein Isolate, Chocolate",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "1.99 lb",
+      "label_facts": {
+        "active_grams_per_serving": 21.0,
+        "serving_size_grams": 30.2,
+        "servings_per_container": null,
+        "net_weight_grams": 906.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 25.2,
+        "protein_percent": 69.5,
+        "non_protein_grams_per_serving": 9.2,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://www.thorne.com/products/dp/whey-protein-isolate-chocolate",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1513727"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Thorne",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Thorne"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/thorne/"
+    },
+    {
+      "spec_id": "transparent-labs-whey-isolate-milk-chocolate-1047g",
+      "brand": "Transparent Labs",
+      "brand_slug": "transparent-labs",
+      "product_line": "Transparent Labs 100% Grass-Fed Whey Protein Isolate",
+      "label_name": "100% Grass-Fed Whey Protein Isolate, Milk Chocolate",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "1047 g",
+      "label_facts": {
+        "active_grams_per_serving": 28.0,
+        "serving_size_grams": 34.9,
+        "servings_per_container": null,
+        "net_weight_grams": 1047.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 33.6,
+        "protein_percent": 80.2,
+        "non_protein_grams_per_serving": 6.9,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": true,
+        "source_url": "https://www.transparentlabs.com/products/whey-protein-isolate?variant=39366090752093",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-12-15",
+          "search_term": null,
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1756598"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Transparent Labs",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Transparent%20Labs"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Transparent Labs",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Transparent%20Labs"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/transparent-labs/"
+    },
+    {
+      "spec_id": "transparent-labs-creatine-hmb-unflavored-210g",
+      "brand": "Transparent Labs",
+      "brand_slug": "transparent-labs",
+      "product_line": "Transparent Labs Creatine HMB",
+      "label_name": "Creatine HMB, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "210 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 30,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 30.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.transparentlabs.com/products/creatine-hmb?variant=39785037103197",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-12-15",
+          "search_term": null,
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1755008"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Transparent Labs",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Transparent%20Labs"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Transparent Labs",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Transparent%20Labs"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/transparent-labs/"
+    },
+    {
+      "spec_id": "now-sports-creatine-capsules-120-capsules",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Creatine Monohydrate Capsules",
+      "label_name": "Sports Creatine Monohydrate Capsules",
+      "category": "creatine",
+      "kind": "capsules",
+      "net_content": "120 capsules",
+      "label_facts": {
+        "active_grams_per_serving": 4.5,
+        "serving_size_grams": null,
+        "servings_per_container": 20,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 18.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/245306",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-creatine-monohydrate-capsules"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "now-sports-creatine-capsules-240-capsules",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Creatine Monohydrate Capsules",
+      "label_name": "Sports Creatine Monohydrate Capsules",
+      "category": "creatine",
+      "kind": "capsules",
+      "net_content": "240 capsules",
+      "label_facts": {
+        "active_grams_per_serving": 4.5,
+        "serving_size_grams": null,
+        "servings_per_container": 40,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 36.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/314259",
+        "checked_on": "2026-12-07"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-creatine-monohydrate-capsules"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "now-sports-whey-concentrate-680g",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Whey Protein Concentrate",
+      "label_name": "Sports Whey Protein Concentrate, Unflavored",
+      "category": "protein",
+      "kind": "whey-concentrate",
+      "net_content": "1.5 lb",
+      "label_facts": {
+        "active_grams_per_serving": 24.0,
+        "serving_size_grams": 33.0,
+        "servings_per_container": null,
+        "net_weight_grams": 680.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 19.8,
+        "protein_percent": 72.7,
+        "non_protein_grams_per_serving": 9.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://dsld.od.nih.gov/label/314510",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Foods",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=NOW+Foods"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Sports",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-whey-protein-concentrate"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "sports-research-creatine-capsules-120-capsules",
+      "brand": "Sports Research",
+      "brand_slug": "sports-research",
+      "product_line": "Sports Research Micronized Creatine Monohydrate Capsules",
+      "label_name": "Micronized Creatine Monohydrate Capsules",
+      "category": "creatine",
+      "kind": "capsules",
+      "net_content": "120 capsules",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 30,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 30.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.sportsresearch.com/products/creatine-monohydrate-capsules",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/sports-research/creatine-monohydrate-capsules"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/sports-research/"
+    },
+    {
+      "spec_id": "ascent-100-whey-protein-chocolate-907g",
+      "brand": "Ascent",
+      "brand_slug": "ascent",
+      "product_line": "Ascent 100% Whey Protein",
+      "label_name": "100% Whey Protein, Chocolate",
+      "category": "protein",
+      "kind": "whey-blend",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 33.0,
+        "servings_per_container": null,
+        "net_weight_grams": 907.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 27.5,
+        "protein_percent": 75.8,
+        "non_protein_grams_per_serving": 8.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://www.ascentprotein.com/products/chocolate-protein-powder?variant=31916927221834",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Ascent",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Ascent"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-12-15",
+          "search_term": null,
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/ascent/ascent-100-whey-protein-powder-blend"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Ascent",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Ascent"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/ascent/"
+    },
+    {
+      "spec_id": "gol-sport-grass-fed-whey-660g",
+      "brand": "Garden of Life",
+      "brand_slug": "garden-of-life",
+      "product_line": "Garden of Life Sport Certified Grass Fed Whey",
+      "label_name": "Sport Certified Grass Fed Whey, Vanilla",
+      "category": "protein",
+      "kind": "milk-blend",
+      "net_content": "660 g",
+      "label_facts": {
+        "active_grams_per_serving": 24.0,
+        "serving_size_grams": 33.0,
+        "servings_per_container": null,
+        "net_weight_grams": 660.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 19.2,
+        "protein_percent": 72.7,
+        "non_protein_grams_per_serving": 9.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": true,
+        "source_url": "https://www.gardenoflife.com/sport-certified-grass-fed-whey-powder-vanilla",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1545203"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Garden of Life",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Garden%20of%20Life"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/garden-of-life/"
+    },
+    {
+      "spec_id": "muscle-milk-genuine-chocolate-875g",
+      "brand": "Muscle Milk",
+      "brand_slug": "muscle-milk",
+      "product_line": "Muscle Milk Genuine Protein Powder",
+      "label_name": "Genuine Protein Powder, Chocolate",
+      "category": "protein",
+      "kind": "milk-blend",
+      "net_content": "875 g",
+      "label_facts": {
+        "active_grams_per_serving": 32.0,
+        "serving_size_grams": 70.0,
+        "servings_per_container": null,
+        "net_weight_grams": 875.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 16.0,
+        "protein_percent": 45.7,
+        "non_protein_grams_per_serving": 38.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://www.musclemilk.com/powders",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-12-15",
+          "search_term": null,
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1101961"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Muscle Milk",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Muscle%20Milk"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Muscle Milk",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Muscle%20Milk"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/muscle-milk/"
+    },
+    {
+      "spec_id": "muscle-milk-pro-series-knockout-chocolate-907g",
+      "brand": "Muscle Milk",
+      "brand_slug": "muscle-milk",
+      "product_line": "Muscle Milk Pro Series Protein Powder",
+      "label_name": "Pro Series Protein Powder, Knockout Chocolate",
+      "category": "protein",
+      "kind": "milk-blend",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 50.0,
+        "serving_size_grams": 82.0,
+        "servings_per_container": null,
+        "net_weight_grams": 907.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 22.1,
+        "protein_percent": 61.0,
+        "non_protein_grams_per_serving": 32.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://www.musclemilk.com/powders/pro-series-protein-powder-supplement/knockout-chocolate/2lb",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-12-15",
+          "search_term": null,
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1672807"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Muscle Milk",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Muscle%20Milk"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Muscle Milk",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Muscle%20Milk"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/muscle-milk/"
+    },
+    {
+      "spec_id": "now-sports-organic-pea-protein-680g",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Organic Pea Protein",
+      "label_name": "Sports Organic Pea Protein, Unflavored",
+      "category": "protein",
+      "kind": "plant",
+      "net_content": "1.5 lb",
+      "label_facts": {
+        "active_grams_per_serving": 14.0,
+        "serving_size_grams": 20.0,
+        "servings_per_container": null,
+        "net_weight_grams": 680.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 19.0,
+        "protein_percent": 70.0,
+        "non_protein_grams_per_serving": 6.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://www.nowfoods.com/products/sports-nutrition/pea-protein-organic-powder",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Foods",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=NOW+Foods"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Sports",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-organic-pea-protein"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "now-sports-pea-protein-340g",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Pea Protein",
+      "label_name": "Sports Pea Protein, Unflavored",
+      "category": "protein",
+      "kind": "plant",
+      "net_content": "12 oz",
+      "label_facts": {
+        "active_grams_per_serving": 24.0,
+        "serving_size_grams": 33.0,
+        "servings_per_container": null,
+        "net_weight_grams": 340.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 9.9,
+        "protein_percent": 72.7,
+        "non_protein_grams_per_serving": 9.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://dsld.od.nih.gov/label/205324",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Foods",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=NOW+Foods"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Sports",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-pea-protein"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "now-sports-pea-protein-907g",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Pea Protein",
+      "label_name": "Sports Pea Protein, Unflavored",
+      "category": "protein",
+      "kind": "plant",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 24.0,
+        "serving_size_grams": 33.0,
+        "servings_per_container": null,
+        "net_weight_grams": 907.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 26.4,
+        "protein_percent": 72.7,
+        "non_protein_grams_per_serving": 9.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://dsld.od.nih.gov/label/205343",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Foods",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=NOW+Foods"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Sports",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-pea-protein"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "now-sports-soy-isolate-544g",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Soy Protein Isolate",
+      "label_name": "Sports Soy Protein Isolate, Unflavored",
+      "category": "protein",
+      "kind": "plant",
+      "net_content": "1.2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 20.0,
+        "serving_size_grams": 24.0,
+        "servings_per_container": null,
+        "net_weight_grams": 544.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 18.1,
+        "protein_percent": 83.3,
+        "non_protein_grams_per_serving": 4.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://dsld.od.nih.gov/label/314502",
+        "checked_on": "2026-12-06"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Foods",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=NOW+Foods"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Sports",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-soy-protein-isolate"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "now-sports-soy-isolate-907g",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Soy Protein Isolate",
+      "label_name": "Sports Soy Protein Isolate, Unflavored",
+      "category": "protein",
+      "kind": "plant",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 20.0,
+        "serving_size_grams": 24.0,
+        "servings_per_container": null,
+        "net_weight_grams": 907.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 30.2,
+        "protein_percent": 83.3,
+        "non_protein_grams_per_serving": 4.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://dsld.od.nih.gov/label/314503",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Foods",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=NOW+Foods"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Sports",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-soy-protein-isolate"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "now-sports-brown-rice-protein-907g",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Sprouted Brown Rice Protein",
+      "label_name": "Sports Sprouted Brown Rice Protein, Unflavored",
+      "category": "protein",
+      "kind": "plant",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 4.0,
+        "serving_size_grams": 5.0,
+        "servings_per_container": null,
+        "net_weight_grams": 907.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 29.0,
+        "protein_percent": 80.0,
+        "non_protein_grams_per_serving": 1.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://dsld.od.nih.gov/label/205665",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Foods",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=NOW+Foods"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Sports",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-sprouted-brown-rice-protein"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "vega-protein-recovery-vanilla-828g",
+      "brand": "Vega",
+      "brand_slug": "vega",
+      "product_line": "Vega Protein + Recovery",
+      "label_name": "Protein + Recovery (formerly Vega Sport Premium Protein), Vanilla",
+      "category": "protein",
+      "kind": "plant",
+      "net_content": "29.2 oz",
+      "label_facts": {
+        "active_grams_per_serving": 30.0,
+        "serving_size_grams": 41.0,
+        "servings_per_container": null,
+        "net_weight_grams": 828.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 24.2,
+        "protein_percent": 73.2,
+        "non_protein_grams_per_serving": 11.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://myvega.com/products/vega-protein-recovery-premium-protein",
+        "checked_on": "2026-12-11"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "listed",
+          "checked_on": "2026-12-11",
+          "search_term": null,
+          "official_url": "https://www.nsfsport.com/certified-products/listing-detail.php?id=1610763"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Vega",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Vega"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Vega",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Vega"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/vega/"
+    },
+    {
+      "spec_id": "now-sports-egg-white-protein-544g",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Egg White Protein with BCAAs",
+      "label_name": "Sports Egg White Protein with BCAAs, Unflavored",
+      "category": "protein",
+      "kind": "egg",
+      "net_content": "1.2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 15.0,
+        "serving_size_grams": 20.0,
+        "servings_per_container": null,
+        "net_weight_grams": 544.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 16.3,
+        "protein_percent": 75.0,
+        "non_protein_grams_per_serving": 5.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://www.nowfoods.com/products/sports-nutrition/egg-white-protein-unflavored-powder",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 1,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Foods",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=NOW+Foods"
+        },
+        "informed_sport": {
+          "status": "listed",
+          "checked_on": "2026-11-29",
+          "search_term": "NOW Sports",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search/now-foods/now-sports-egg-white-protein"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "allmax-creatine-powder-1000g",
+      "brand": "ALLMAX",
+      "brand_slug": "allmax",
+      "product_line": "ALLMAX Creatine",
+      "label_name": "Creatine, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "1000 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 200,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 200.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/325791",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/allmax/"
+    },
+    {
+      "spec_id": "allmax-creatine-powder-400g",
+      "brand": "ALLMAX",
+      "brand_slug": "allmax",
+      "product_line": "ALLMAX Creatine",
+      "label_name": "Creatine, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "400 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 80,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 80.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/325793",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/allmax/"
+    },
+    {
+      "spec_id": "bloom-creatine-powder-254g",
+      "brand": "Bloom Nutrition",
+      "brand_slug": "bloom-nutrition",
+      "product_line": "Bloom Nutrition Creatine Monohydrate",
+      "label_name": "Creatine Monohydrate, Raspberry Lemon",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "254 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 40,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 40.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://bloomnu.com/products/creatine?variant=44569140166756",
+        "checked_on": "2026-12-07"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Bloom",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Bloom"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Bloom",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Bloom"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-30",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/bloom-nutrition/"
+    },
+    {
+      "spec_id": "clean-simple-eats-whey-isolate-vanilla-750g",
+      "brand": "Clean Simple Eats",
+      "brand_slug": "clean-simple-eats",
+      "product_line": "Clean Simple Eats Whey Protein Powder",
+      "label_name": "Whey Protein Powder, Simply Vanilla",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "750 g",
+      "label_facts": {
+        "active_grams_per_serving": 20.0,
+        "serving_size_grams": 25.0,
+        "servings_per_container": null,
+        "net_weight_grams": 750.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 24.0,
+        "protein_percent": 80.0,
+        "non_protein_grams_per_serving": 5.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": true,
+        "source_url": "https://cleansimpleeats.com/products/vanilla-protein-powder",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Clean Simple Eats",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Clean%20Simple%20Eats"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Clean Simple Eats",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Clean%20Simple%20Eats"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Clean Simple Eats",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Clean%20Simple%20Eats"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/clean-simple-eats/"
+    },
+    {
+      "spec_id": "dymatize-iso100-gourmet-chocolate-2300g",
+      "brand": "Dymatize",
+      "brand_slug": "dymatize",
+      "product_line": "Dymatize ISO100 Hydrolyzed 100% Whey Protein Isolate",
+      "label_name": "ISO100 Hydrolyzed 100% Whey Protein Isolate, Gourmet Chocolate",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "5 lb",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 32.0,
+        "servings_per_container": null,
+        "net_weight_grams": 2300.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 71.9,
+        "protein_percent": 78.1,
+        "non_protein_grams_per_serving": 7.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://dymatize.com/products/iso100-gourmet-chocolate",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Dymatize",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Dymatize"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "ISO100",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=ISO100"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Dymatize",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Dymatize"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/dymatize/"
+    },
+    {
+      "spec_id": "dymatize-iso100-610g",
+      "brand": "Dymatize",
+      "brand_slug": "dymatize",
+      "product_line": "Dymatize ISO100 Hydrolyzed 100% Whey Protein Isolate",
+      "label_name": "ISO100 Hydrolyzed 100% Whey Protein Isolate, Gourmet Vanilla",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "1.34 lb",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 30.0,
+        "servings_per_container": null,
+        "net_weight_grams": 610.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 20.3,
+        "protein_percent": 83.3,
+        "non_protein_grams_per_serving": 5.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://dymatize.com/products/iso100-gourmet-vanilla",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Dymatize",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Dymatize"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Dymatize",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Dymatize"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/dymatize/"
+    },
+    {
+      "spec_id": "isopure-zero-carb-creamy-vanilla-1240g",
+      "brand": "Isopure",
+      "brand_slug": "isopure",
+      "product_line": "Isopure Zero Carb Protein Powder",
+      "label_name": "Zero Carb Protein Powder, Creamy Vanilla",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "1240 g",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 31.0,
+        "servings_per_container": null,
+        "net_weight_grams": 1240.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 40.0,
+        "protein_percent": 80.6,
+        "non_protein_grams_per_serving": 6.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://www.theisopurecompany.com/products/flavored-protein-powder?variant=54976256901445",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Isopure",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Isopure"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Isopure",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Isopure"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Isopure",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Isopure"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/isopure/"
+    },
+    {
+      "spec_id": "isopure-zero-carb-1160g",
+      "brand": "Isopure",
+      "brand_slug": "isopure",
+      "product_line": "Isopure Zero Carb Protein Powder",
+      "label_name": "Zero Carb Protein Powder, Unflavored",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "2.55 lb",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 29.0,
+        "servings_per_container": null,
+        "net_weight_grams": 1160.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 40.0,
+        "protein_percent": 86.2,
+        "non_protein_grams_per_serving": 4.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://www.theisopurecompany.com/products/unflavored-protein-powder",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Isopure",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Isopure"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Isopure",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Isopure"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/isopure/"
+    },
+    {
+      "spec_id": "micro-ingredients-creatine-powder-1000g",
+      "brand": "Micro Ingredients",
+      "brand_slug": "micro-ingredients",
+      "product_line": "Micro Ingredients Creatine Monohydrate Powder",
+      "label_name": "Creatine Monohydrate Powder, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "1000 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 200,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 200.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.microingredients.com/products/micronized-creatine-monohydrate-unflavored",
+        "checked_on": "2026-12-07"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/micro-ingredients/"
+    },
+    {
+      "spec_id": "micro-ingredients-creatine-powder-500g",
+      "brand": "Micro Ingredients",
+      "brand_slug": "micro-ingredients",
+      "product_line": "Micro Ingredients Creatine Monohydrate Powder",
+      "label_name": "Creatine Monohydrate Powder, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "500 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 100,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 100.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.microingredients.com/products/micronized-creatine-monohydrate-unflavored",
+        "checked_on": "2026-12-07"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/micro-ingredients/"
+    },
+    {
+      "spec_id": "muscletech-platinum-creatine-powder-400g",
+      "brand": "MuscleTech",
+      "brand_slug": "muscletech",
+      "product_line": "MuscleTech Platinum 100% Creatine Monohydrate",
+      "label_name": "Platinum 100% Creatine Monohydrate, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "400 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 80,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 80.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/258012",
+        "checked_on": "2026-12-06"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/muscletech/"
+    },
+    {
+      "spec_id": "now-sports-micronized-creatine-powder-500g",
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "product_line": "NOW Foods Sports Micronized Creatine Monohydrate",
+      "label_name": "Sports Micronized Creatine Monohydrate",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "500 g",
+      "label_facts": {
+        "active_grams_per_serving": 4.2,
+        "serving_size_grams": null,
+        "servings_per_container": 119,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 100.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/245315",
+        "checked_on": "2026-12-06"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "spec_id": "nutrabio-creatine-powder-1000g",
+      "brand": "NutraBio",
+      "brand_slug": "nutrabio",
+      "product_line": "NutraBio Micronized Creatine Monohydrate",
+      "label_name": "Micronized Creatine Monohydrate, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "1000 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 200,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 200.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://nutrabio.com/products/creatine-monohydrate-powder",
+        "checked_on": "2026-12-07"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/nutrabio/"
+    },
+    {
+      "spec_id": "nutrabio-creatine-powder-150g",
+      "brand": "NutraBio",
+      "brand_slug": "nutrabio",
+      "product_line": "NutraBio Micronized Creatine Monohydrate",
+      "label_name": "Micronized Creatine Monohydrate, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "150 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 30,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 30.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://nutrabio.com/products/creatine-monohydrate-powder",
+        "checked_on": "2026-12-07"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/nutrabio/"
+    },
+    {
+      "spec_id": "nutrabio-creatine-powder-300g",
+      "brand": "NutraBio",
+      "brand_slug": "nutrabio",
+      "product_line": "NutraBio Micronized Creatine Monohydrate",
+      "label_name": "Micronized Creatine Monohydrate, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "300 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 60,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 60.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://nutrabio.com/products/creatine-monohydrate-powder",
+        "checked_on": "2026-12-06"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/nutrabio/"
+    },
+    {
+      "spec_id": "nutrabio-creatine-powder-500g",
+      "brand": "NutraBio",
+      "brand_slug": "nutrabio",
+      "product_line": "NutraBio Micronized Creatine Monohydrate",
+      "label_name": "Micronized Creatine Monohydrate, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "500 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 100,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 100.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/213073",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/nutrabio/"
+    },
+    {
+      "spec_id": "nutricost-creatine-powder-1000g",
+      "brand": "Nutricost",
+      "brand_slug": "nutricost",
+      "product_line": "Nutricost Creatine Monohydrate",
+      "label_name": "Creatine Monohydrate, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "1000 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 200,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 200.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://dsld.od.nih.gov/label/307784",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/nutricost/"
+    },
+    {
+      "spec_id": "nutricost-grass-fed-whey-isolate-907g",
+      "brand": "Nutricost",
+      "brand_slug": "nutricost",
+      "product_line": "Nutricost Grass-Fed Whey Protein Isolate",
+      "label_name": "Grass-Fed Whey Protein Isolate, Unflavored",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 30.0,
+        "serving_size_grams": 35.0,
+        "servings_per_container": null,
+        "net_weight_grams": 907.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 31.1,
+        "protein_percent": 85.7,
+        "non_protein_grams_per_serving": 5.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": true,
+        "source_url": "https://nutricost.com/products/nutricost-grass-fed-whey-protein-isolate-powder-5-lbs",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Nutricost",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Nutricost"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Nutricost",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Nutricost"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/nutricost/"
+    },
+    {
+      "spec_id": "nutricost-whey-isolate-2268g",
+      "brand": "Nutricost",
+      "brand_slug": "nutricost",
+      "product_line": "Nutricost Whey Protein Isolate",
+      "label_name": "Whey Protein Isolate, Unflavored",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "5 lb",
+      "label_facts": {
+        "active_grams_per_serving": 30.0,
+        "serving_size_grams": 35.0,
+        "servings_per_container": null,
+        "net_weight_grams": 2268.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 77.8,
+        "protein_percent": 85.7,
+        "non_protein_grams_per_serving": 5.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://nutricost.com/products/nutricost-whey-protein-isolate-powder-5-lbs",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Nutricost",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Nutricost"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Nutricost",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Nutricost"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/nutricost/"
+    },
+    {
+      "spec_id": "nutricost-whey-isolate-907g",
+      "brand": "Nutricost",
+      "brand_slug": "nutricost",
+      "product_line": "Nutricost Whey Protein Isolate",
+      "label_name": "Whey Protein Isolate, Unflavored",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 30.0,
+        "serving_size_grams": 35.0,
+        "servings_per_container": null,
+        "net_weight_grams": 907.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 31.1,
+        "protein_percent": 85.7,
+        "non_protein_grams_per_serving": 5.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://nutricost.com/products/nutricost-whey-protein-isolate-powder-5-lbs",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Nutricost",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Nutricost"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Nutricost",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Nutricost"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/nutricost/"
+    },
+    {
+      "spec_id": "on-gold-standard-isolate-1360g",
+      "brand": "Optimum Nutrition",
+      "brand_slug": "optimum-nutrition",
+      "product_line": "Optimum Nutrition Gold Standard 100% Isolate",
+      "label_name": "Gold Standard 100% Isolate, Chocolate Bliss",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "3 lb",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 31.0,
+        "servings_per_container": null,
+        "net_weight_grams": 1360.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 43.9,
+        "protein_percent": 80.6,
+        "non_protein_grams_per_serving": 6.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://dsld.od.nih.gov/label/331938",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Optimum Nutrition",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Optimum+Nutrition"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Optimum Nutrition",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Optimum%20Nutrition"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/optimum-nutrition/"
+    },
+    {
+      "spec_id": "on-micronized-creatine-powder-300g",
+      "brand": "Optimum Nutrition",
+      "brand_slug": "optimum-nutrition",
+      "product_line": "Optimum Nutrition Micronized Creatine Powder",
+      "label_name": "Micronized Creatine Powder, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "300 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 60,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 60.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-powder",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/optimum-nutrition/"
+    },
+    {
+      "spec_id": "on-micronized-creatine-powder-600g",
+      "brand": "Optimum Nutrition",
+      "brand_slug": "optimum-nutrition",
+      "product_line": "Optimum Nutrition Micronized Creatine Powder",
+      "label_name": "Micronized Creatine Powder, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "600 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 120,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 120.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-powder",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/optimum-nutrition/"
+    },
+    {
+      "spec_id": "orgain-creatine-powder-500g",
+      "brand": "Orgain",
+      "brand_slug": "orgain",
+      "product_line": "Orgain Micronized Creatine Monohydrate",
+      "label_name": "Micronized Creatine Monohydrate, Unflavored",
+      "category": "creatine",
+      "kind": "powder",
+      "net_content": "500 g",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 100,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 100.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://orgain.com/products/creatine-monohydrate-micronized-powder",
+        "checked_on": "2026-12-11"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Orgain",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Orgain"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Orgain",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Orgain"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Orgain",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Orgain"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/orgain/"
+    },
+    {
+      "spec_id": "rule-one-r1-protein-chocolate-fudge-672g",
+      "brand": "Rule One",
+      "brand_slug": "rule-one",
+      "product_line": "Rule One R1 Protein Whey Isolate",
+      "label_name": "R1 Protein Whey Isolate, Chocolate Fudge",
+      "category": "protein",
+      "kind": "whey-isolate",
+      "net_content": "672 g",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 32.0,
+        "servings_per_container": null,
+        "net_weight_grams": 672.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 21.0,
+        "protein_percent": 78.1,
+        "non_protein_grams_per_serving": 7.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://www.ruleoneproteins.com/products/r1-protein-whey-isolate",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Rule One",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Rule%20One"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Rule One",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Rule%20One"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Rule One",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Rule%20One"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/rule-one/"
+    },
+    {
+      "spec_id": "levels-grass-fed-whey-907g",
+      "brand": "Levels",
+      "brand_slug": "levels",
+      "product_line": "Levels Grass Fed Whey Protein Powder",
+      "label_name": "Grass Fed Whey Protein Powder, Vanilla Bean",
+      "category": "protein",
+      "kind": "whey-concentrate",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 24.0,
+        "serving_size_grams": 32.0,
+        "servings_per_container": null,
+        "net_weight_grams": 907.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 27.2,
+        "protein_percent": 75.0,
+        "non_protein_grams_per_serving": 8.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": true,
+        "source_url": "https://levelsprotein.com/products/grass-fed-whey-protein",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Levels",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Levels"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Levels",
+          "official_url": "https://sport.wetestyoutrust.com/certified-brands"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/levels/"
+    },
+    {
+      "spec_id": "life-extension-creatine-capsules-120-capsules",
+      "brand": "Life Extension",
+      "brand_slug": "life-extension",
+      "product_line": "Life Extension Creatine Capsules",
+      "label_name": "Creatine Capsules",
+      "category": "creatine",
+      "kind": "capsules",
+      "net_content": "120 capsules",
+      "label_facts": {
+        "active_grams_per_serving": 1.0,
+        "serving_size_grams": null,
+        "servings_per_container": 60,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 12.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.lifeextension.com/vitamins-supplements/item01529/creatine-capsules",
+        "checked_on": "2026-12-07"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/life-extension/"
+    },
+    {
+      "spec_id": "naked-whey-unflavored-907g",
+      "brand": "Naked Nutrition",
+      "brand_slug": "naked-nutrition",
+      "product_line": "Naked Whey",
+      "label_name": "Naked Whey, Unflavored",
+      "category": "protein",
+      "kind": "whey-concentrate",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 30.0,
+        "servings_per_container": null,
+        "net_weight_grams": 907.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 30.2,
+        "protein_percent": 83.3,
+        "non_protein_grams_per_serving": 5.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": true,
+        "source_url": "https://nakednutrition.com/products/grass-fed-whey-protein-powder",
+        "checked_on": "2026-12-11"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Naked",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Naked"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Naked",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Naked"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-11",
+          "search_term": "Naked",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Naked"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/naked-nutrition/"
+    },
+    {
+      "spec_id": "natural-factors-grass-fed-whey-907g",
+      "brand": "Natural Factors",
+      "brand_slug": "natural-factors",
+      "product_line": "Natural Factors Whey Factors Grass Fed Whey Protein",
+      "label_name": "Whey Factors Grass Fed Whey Protein, Unflavored",
+      "category": "protein",
+      "kind": "whey-concentrate",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 19.0,
+        "serving_size_grams": 26.0,
+        "servings_per_container": null,
+        "net_weight_grams": 907.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 26.5,
+        "protein_percent": 73.1,
+        "non_protein_grams_per_serving": 7.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": true,
+        "source_url": "https://naturalfactors.com/products/whey-protein-unflavored",
+        "checked_on": "2026-12-07"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Natural Factors",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Natural+Factors"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Natural Factors",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Natural%20Factors"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/natural-factors/"
+    },
+    {
+      "spec_id": "nutricost-creatine-capsules-180-capsules",
+      "brand": "Nutricost",
+      "brand_slug": "nutricost",
+      "product_line": "Nutricost Creatine Monohydrate Capsules",
+      "label_name": "Creatine Monohydrate Capsules",
+      "category": "creatine",
+      "kind": "capsules",
+      "net_content": "180 capsules",
+      "label_facts": {
+        "active_grams_per_serving": 3.0,
+        "serving_size_grams": null,
+        "servings_per_container": 45,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 27.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://nutricost.com/products/nutricost-creatine-monohydrate-750mg-500-capsules",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/nutricost/"
+    },
+    {
+      "spec_id": "nutricost-creatine-capsules-500-capsules",
+      "brand": "Nutricost",
+      "brand_slug": "nutricost",
+      "product_line": "Nutricost Creatine Monohydrate Capsules",
+      "label_name": "Creatine Monohydrate Capsules",
+      "category": "creatine",
+      "kind": "capsules",
+      "net_content": "500 capsules",
+      "label_facts": {
+        "active_grams_per_serving": 3.0,
+        "serving_size_grams": null,
+        "servings_per_container": 125,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 75.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://nutricost.com/products/nutricost-creatine-monohydrate-750mg-500-capsules",
+        "checked_on": "2026-12-06"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/nutricost/"
+    },
+    {
+      "spec_id": "nutricost-grass-fed-whey-907g",
+      "brand": "Nutricost",
+      "brand_slug": "nutricost",
+      "product_line": "Nutricost Grass-Fed Whey Protein",
+      "label_name": "Grass-Fed Whey Protein, Unflavored",
+      "category": "protein",
+      "kind": "whey-concentrate",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 33.0,
+        "servings_per_container": null,
+        "net_weight_grams": 907.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 27.5,
+        "protein_percent": 75.8,
+        "non_protein_grams_per_serving": 8.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": true,
+        "source_url": "https://nutricost.com/products/nutricost-grass-fed-whey-protein-concentrate-powder-5-lbs",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Nutricost",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Nutricost"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Nutricost",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Nutricost"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/nutricost/"
+    },
+    {
+      "spec_id": "nutricost-whey-concentrate-2268g",
+      "brand": "Nutricost",
+      "brand_slug": "nutricost",
+      "product_line": "Nutricost Whey Protein Concentrate",
+      "label_name": "Whey Protein Concentrate, Unflavored",
+      "category": "protein",
+      "kind": "whey-concentrate",
+      "net_content": "5 lb",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 33.0,
+        "servings_per_container": null,
+        "net_weight_grams": 2268.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 68.7,
+        "protein_percent": 75.8,
+        "non_protein_grams_per_serving": 8.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://nutricost.com/products/nutricost-whey-protein-concentrate-powder-5-lbs",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Nutricost",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Nutricost"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Nutricost",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Nutricost"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/nutricost/"
+    },
+    {
+      "spec_id": "on-micronized-creatine-capsules-100-capsules",
+      "brand": "Optimum Nutrition",
+      "brand_slug": "optimum-nutrition",
+      "product_line": "Optimum Nutrition Micronized Creatine Capsules",
+      "label_name": "Micronized Creatine Capsules",
+      "category": "creatine",
+      "kind": "capsules",
+      "net_content": "100 capsules",
+      "label_facts": {
+        "active_grams_per_serving": 2.5,
+        "serving_size_grams": null,
+        "servings_per_container": 50,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 25.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-capsules",
+        "checked_on": "2026-12-06"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/optimum-nutrition/"
+    },
+    {
+      "spec_id": "on-micronized-creatine-capsules-200-capsules",
+      "brand": "Optimum Nutrition",
+      "brand_slug": "optimum-nutrition",
+      "product_line": "Optimum Nutrition Micronized Creatine Capsules",
+      "label_name": "Micronized Creatine Capsules",
+      "category": "creatine",
+      "kind": "capsules",
+      "net_content": "200 capsules",
+      "label_facts": {
+        "active_grams_per_serving": 2.5,
+        "serving_size_grams": null,
+        "servings_per_container": 100,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 50.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-capsules",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/optimum-nutrition/"
+    },
+    {
+      "spec_id": "on-micronized-creatine-capsules-300-capsules",
+      "brand": "Optimum Nutrition",
+      "brand_slug": "optimum-nutrition",
+      "product_line": "Optimum Nutrition Micronized Creatine Capsules",
+      "label_name": "Micronized Creatine Capsules",
+      "category": "creatine",
+      "kind": "capsules",
+      "net_content": "300 capsules",
+      "label_facts": {
+        "active_grams_per_serving": 2.5,
+        "serving_size_grams": null,
+        "servings_per_container": 150,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 75.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": true,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.optimumnutrition.com/en-us/products/creatine-monohydrate-micronized-capsules",
+        "checked_on": "2026-12-06"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=creatine"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=creatine"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-26",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/optimum-nutrition/"
+    },
+    {
+      "spec_id": "body-fortress-super-advanced-whey-chocolate-807g",
+      "brand": "Body Fortress",
+      "brand_slug": "body-fortress",
+      "product_line": "Body Fortress Super Advanced Whey Protein",
+      "label_name": "Super Advanced Whey Protein, Chocolate",
+      "category": "protein",
+      "kind": "whey-blend",
+      "net_content": "807 g",
+      "label_facts": {
+        "active_grams_per_serving": 30.0,
+        "serving_size_grams": 45.0,
+        "servings_per_container": null,
+        "net_weight_grams": 807.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 21.5,
+        "protein_percent": 66.7,
+        "non_protein_grams_per_serving": 15.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://www.bodyfortress.com/products/100-whey-premium-protein-powder-chocolate",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Body Fortress",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Body%20Fortress"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Body Fortress",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Body%20Fortress"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Body Fortress",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Body%20Fortress"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/body-fortress/"
+    },
+    {
+      "spec_id": "ghost-whey-cereal-milk-924g",
+      "brand": "GHOST",
+      "brand_slug": "ghost",
+      "product_line": "GHOST WHEY Protein Powder",
+      "label_name": "WHEY Protein Powder, Cereal Milk",
+      "category": "protein",
+      "kind": "whey-blend",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 34.5,
+        "servings_per_container": null,
+        "net_weight_grams": 924.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 26.8,
+        "protein_percent": 72.5,
+        "non_protein_grams_per_serving": 9.5,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://www.ghostlifestyle.com/products/ghost-whey-cereal-milk",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Ghost",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Ghost"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Ghost",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Ghost"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Ghost",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Ghost"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/ghost/"
+    },
+    {
+      "spec_id": "on-gold-standard-whey-protein-2290g",
+      "brand": "Optimum Nutrition",
+      "brand_slug": "optimum-nutrition",
+      "product_line": "Optimum Nutrition Gold Standard 100% Whey Protein",
+      "label_name": "Gold Standard 100% Whey Protein, Double Rich Chocolate",
+      "category": "protein",
+      "kind": "whey-blend",
+      "net_content": "5.05 lb",
+      "label_facts": {
+        "active_grams_per_serving": 24.0,
+        "serving_size_grams": 31.0,
+        "servings_per_container": null,
+        "net_weight_grams": 2290.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 70.9,
+        "protein_percent": 77.4,
+        "non_protein_grams_per_serving": 7.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://www.optimumnutrition.com/en-us/products/gold-standard-100-whey-protein-powder",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Optimum Nutrition",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Optimum+Nutrition"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Optimum Nutrition",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Optimum%20Nutrition"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/optimum-nutrition/"
+    },
+    {
+      "spec_id": "on-gold-standard-whey-protein-899g",
+      "brand": "Optimum Nutrition",
+      "brand_slug": "optimum-nutrition",
+      "product_line": "Optimum Nutrition Gold Standard 100% Whey Protein",
+      "label_name": "Gold Standard 100% Whey Protein, Double Rich Chocolate",
+      "category": "protein",
+      "kind": "whey-blend",
+      "net_content": "1.98 lb",
+      "label_facts": {
+        "active_grams_per_serving": 24.0,
+        "serving_size_grams": 31.0,
+        "servings_per_container": null,
+        "net_weight_grams": 899.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 27.8,
+        "protein_percent": 77.4,
+        "non_protein_grams_per_serving": 7.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://www.optimumnutrition.com/en-us/products/gold-standard-100-whey-protein-powder",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Optimum Nutrition",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Optimum+Nutrition"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Optimum Nutrition",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Optimum%20Nutrition"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/optimum-nutrition/"
+    },
+    {
+      "spec_id": "premier-protein-whey-vanilla-milkshake-663g",
+      "brand": "Premier Protein",
+      "brand_slug": "premier-protein",
+      "product_line": "Premier Protein 100% Whey Protein Powder",
+      "label_name": "100% Whey Protein Powder, Vanilla Milkshake",
+      "category": "protein",
+      "kind": "whey-blend",
+      "net_content": "663 g",
+      "label_facts": {
+        "active_grams_per_serving": 30.0,
+        "serving_size_grams": 39.0,
+        "servings_per_container": null,
+        "net_weight_grams": 663.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 20.4,
+        "protein_percent": 76.9,
+        "non_protein_grams_per_serving": 9.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://www.premierprotein.com/products/vanilla-milkshake-protein-powder",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Premier Protein",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Premier%20Protein"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Premier Protein",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Premier%20Protein"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "Premier Protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=Premier%20Protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/premier-protein/"
+    },
+    {
+      "spec_id": "ryse-loaded-protein-cinnamon-toast-972g",
+      "brand": "RYSE",
+      "brand_slug": "ryse",
+      "product_line": "RYSE Loaded Protein",
+      "label_name": "Loaded Protein, Cinnamon Toast",
+      "category": "protein",
+      "kind": "whey-blend",
+      "net_content": "972 g",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 36.0,
+        "servings_per_container": null,
+        "net_weight_grams": 972.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 27.0,
+        "protein_percent": 69.4,
+        "non_protein_grams_per_serving": 11.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://rysesupps.com/products/loaded-protein?variant=31879078281312",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "RYSE",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=RYSE"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "RYSE",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=RYSE"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "RYSE",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=RYSE"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/ryse/"
+    },
+    {
+      "spec_id": "allmax-casein-fx-907g",
+      "brand": "ALLMAX",
+      "brand_slug": "allmax",
+      "product_line": "ALLMAX Casein-FX",
+      "label_name": "Casein-FX, Chocolate",
+      "category": "protein",
+      "kind": "casein",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 33.0,
+        "servings_per_container": null,
+        "net_weight_grams": 907.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 27.5,
+        "protein_percent": 75.8,
+        "non_protein_grams_per_serving": 8.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://dsld.od.nih.gov/label/325786",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "ALLMAX",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=ALLMAX"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "ALLMAX",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=ALLMAX"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/allmax/"
+    },
+    {
+      "spec_id": "allmax-creatine-gummies-90-gummies",
+      "brand": "ALLMAX",
+      "brand_slug": "allmax",
+      "product_line": "ALLMAX Creatine Gummies",
+      "label_name": "Creatine Gummies, Raspberry Lemonade",
+      "category": "creatine",
+      "kind": "gummies",
+      "net_content": "90 gummies",
+      "label_facts": {
+        "active_grams_per_serving": 1.25,
+        "serving_size_grams": null,
+        "servings_per_container": 90,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 22.5,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://allmaxnutrition.com/products/allmax-creatine-gummies",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "ALLMAX",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=ALLMAX"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "ALLMAX",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=ALLMAX"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-30",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/allmax/"
+    },
+    {
+      "spec_id": "legion-creatine-gummies-120-gummies",
+      "brand": "Legion Athletics",
+      "brand_slug": "legion-athletics",
+      "product_line": "Legion Athletics Creatine Gummies",
+      "label_name": "Creatine Gummies, Sour Green Apple",
+      "category": "creatine",
+      "kind": "gummies",
+      "net_content": "120 gummies",
+      "label_facts": {
+        "active_grams_per_serving": 5.0,
+        "serving_size_grams": null,
+        "servings_per_container": 30,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 30.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://legionathletics.com/products/supplements/creatine-gummies/",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Legion",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Legion"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Legion",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Legion"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-30",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/legion-athletics/"
+    },
+    {
+      "spec_id": "maryruths-creatine-gummies-90-gummies",
+      "brand": "MaryRuth's",
+      "brand_slug": "maryruths",
+      "product_line": "MaryRuth's Creatine Gummies",
+      "label_name": "Creatine Gummies, Tangerine Citrus",
+      "category": "creatine",
+      "kind": "gummies",
+      "net_content": "90 gummies",
+      "label_facts": {
+        "active_grams_per_serving": 3.0,
+        "serving_size_grams": null,
+        "servings_per_container": 30,
+        "net_weight_grams": null,
+        "standard_unit_grams": 5,
+        "standard_units_per_container": 18.0,
+        "protein_percent": null,
+        "non_protein_grams_per_serving": null,
+        "micronized": false,
+        "unflavored": null,
+        "grass_fed": null,
+        "source_url": "https://www.maryruthorganics.com/products/creatine-gummies",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "MaryRuth",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=MaryRuth"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "MaryRuth",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=MaryRuth"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-30",
+          "search_term": "creatine",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=creatine"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/maryruths/"
+    },
+    {
+      "spec_id": "nutricost-casein-907g",
+      "brand": "Nutricost",
+      "brand_slug": "nutricost",
+      "product_line": "Nutricost Casein Protein",
+      "label_name": "Casein Protein, Unflavored",
+      "category": "protein",
+      "kind": "casein",
+      "net_content": "2 lb",
+      "label_facts": {
+        "active_grams_per_serving": 25.0,
+        "serving_size_grams": 30.0,
+        "servings_per_container": null,
+        "net_weight_grams": 907.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 30.2,
+        "protein_percent": 83.3,
+        "non_protein_grams_per_serving": 5.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://nutricost.com/products/nutricost-casein-powder-chocolate",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Nutricost",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Nutricost"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Nutricost",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Nutricost"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/nutricost/"
+    },
+    {
+      "spec_id": "pescience-select-protein-cake-pop-850g",
+      "brand": "PEScience",
+      "brand_slug": "pescience",
+      "product_line": "PEScience Select Protein",
+      "label_name": "Select Protein, Cake Pop",
+      "category": "protein",
+      "kind": "milk-blend",
+      "net_content": "850.5 g",
+      "label_facts": {
+        "active_grams_per_serving": 24.0,
+        "serving_size_grams": 31.5,
+        "servings_per_container": null,
+        "net_weight_grams": 850.5,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 25.9,
+        "protein_percent": 76.2,
+        "non_protein_grams_per_serving": 7.5,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://pescience.com/products/select-protein?variant=28668120399947",
+        "checked_on": "2026-12-15"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "PEScience",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=PEScience"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "PEScience",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=PEScience"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-12-15",
+          "search_term": "PEScience",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=PEScience"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/pescience/"
+    },
+    {
+      "spec_id": "gol-raw-organic-protein-560g",
+      "brand": "Garden of Life",
+      "brand_slug": "garden-of-life",
+      "product_line": "Garden of Life RAW Organic Protein",
+      "label_name": "RAW Organic Protein, Unflavored",
+      "category": "protein",
+      "kind": "plant",
+      "net_content": "560 g",
+      "label_facts": {
+        "active_grams_per_serving": 22.0,
+        "serving_size_grams": 28.0,
+        "servings_per_container": null,
+        "net_weight_grams": 560.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 17.6,
+        "protein_percent": 78.6,
+        "non_protein_grams_per_serving": 6.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://www.gardenoflife.com/raw-organic-protein-powder-unflavored-no-stevia",
+        "checked_on": "2026-12-07"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Garden of Life",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Garden+of+Life"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Garden of Life",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Garden%20of%20Life"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/garden-of-life/"
+    },
+    {
+      "spec_id": "micro-ingredients-pea-protein-2268g",
+      "brand": "Micro Ingredients",
+      "brand_slug": "micro-ingredients",
+      "product_line": "Micro Ingredients Pea Protein Powder",
+      "label_name": "Pea Protein Powder, Unflavored",
+      "category": "protein",
+      "kind": "plant",
+      "net_content": "5 lb",
+      "label_facts": {
+        "active_grams_per_serving": 27.0,
+        "serving_size_grams": 33.0,
+        "servings_per_container": null,
+        "net_weight_grams": 2268.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 74.2,
+        "protein_percent": 81.8,
+        "non_protein_grams_per_serving": 6.0,
+        "micronized": null,
+        "unflavored": true,
+        "grass_fed": false,
+        "source_url": "https://www.microingredients.com/products/pure-pea-protein-powder-unflavored-gluten-free",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Micro Ingredients",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Micro+Ingredients"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Micro Ingredients",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Micro%20Ingredients"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/micro-ingredients/"
+    },
+    {
+      "spec_id": "orgain-organic-protein-plant-720g",
+      "brand": "Orgain",
+      "brand_slug": "orgain",
+      "product_line": "Orgain Organic Protein Powder",
+      "label_name": "Organic Protein Powder, Plant Based, Natural Unsweetened",
+      "category": "protein",
+      "kind": "plant",
+      "net_content": "1.59 lb",
+      "label_facts": {
+        "active_grams_per_serving": 21.0,
+        "serving_size_grams": 36.0,
+        "servings_per_container": null,
+        "net_weight_grams": 720.0,
+        "standard_unit_grams": 25,
+        "standard_units_per_container": 16.8,
+        "protein_percent": 58.3,
+        "non_protein_grams_per_serving": 15.0,
+        "micronized": null,
+        "unflavored": false,
+        "grass_fed": false,
+        "source_url": "https://orgain.com/products/organic-protein-plant-based-protein-powder-natural-unsweetened",
+        "checked_on": "2026-12-04"
+      },
+      "certifications": {
+        "official_listings_count": 0,
+        "nsf_certified_for_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Orgain",
+          "official_url": "https://www.nsfsport.com/certified-products/search-results.php?keyword=Orgain"
+        },
+        "informed_sport": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "Orgain",
+          "official_url": "https://sport.wetestyoutrust.com/supplement-search?search=Orgain"
+        },
+        "usp_verified": {
+          "status": "not_found",
+          "checked_on": "2026-11-29",
+          "search_term": "protein",
+          "official_url": "https://www.quality-supplements.org/usp_verified_products?search_api_fulltext=protein"
+        }
+      },
+      "scoopledger_brand_url": "https://scoopledger.com/brands/orgain/"
+    }
+  ]
+}

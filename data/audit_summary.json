@@ -1,0 +1,140 @@
+{
+  "version": "1.0.0",
+  "as_of": "2026-12-15",
+  "license": "CC-BY-4.0",
+  "source": "https://scoopledger.com/audit/",
+  "totals": {
+    "specifications": 89,
+    "brands": 35,
+    "brands_with_official_listings": 12,
+    "certified_specifications": 38,
+    "certified_percent": 42.7,
+    "unlisted_specifications": 51,
+    "unlisted_percent": 57.3,
+    "by_program": {
+      "nsf_certified_for_sport": 17,
+      "informed_sport": 21,
+      "usp_verified": 0
+    }
+  },
+  "by_category": [
+    {
+      "category": "creatine",
+      "tracked": 43,
+      "certified": 19,
+      "certified_percent": 44.2,
+      "nsf_certified_for_sport": 8,
+      "informed_sport": 11,
+      "usp_verified": 0,
+      "scoopledger_compare_url": "https://scoopledger.com/creatine/compare/"
+    },
+    {
+      "category": "protein",
+      "tracked": 46,
+      "certified": 19,
+      "certified_percent": 41.3,
+      "nsf_certified_for_sport": 9,
+      "informed_sport": 10,
+      "usp_verified": 0,
+      "scoopledger_compare_url": "https://scoopledger.com/protein/compare/"
+    }
+  ],
+  "protein_by_type": [
+    {
+      "protein_type": "whey-isolate",
+      "count": 16,
+      "certified": 6,
+      "protein_percent_min": 69.5,
+      "protein_percent_median": 82.0,
+      "protein_percent_max": 89.7,
+      "non_protein_grams_per_scoop_median": 5.0,
+      "units_25g_median": 28.1
+    },
+    {
+      "protein_type": "casein",
+      "count": 2,
+      "certified": 0,
+      "protein_percent_min": 75.8,
+      "protein_percent_median": 79.5,
+      "protein_percent_max": 83.3,
+      "non_protein_grams_per_scoop_median": 6.5,
+      "units_25g_median": 28.9
+    },
+    {
+      "protein_type": "plant",
+      "count": 10,
+      "certified": 7,
+      "protein_percent_min": 58.3,
+      "protein_percent_median": 75.9,
+      "protein_percent_max": 83.3,
+      "non_protein_grams_per_scoop_median": 6.0,
+      "units_25g_median": 21.6
+    },
+    {
+      "protein_type": "whey-blend",
+      "count": 7,
+      "certified": 1,
+      "protein_percent_min": 66.7,
+      "protein_percent_median": 75.8,
+      "protein_percent_max": 77.4,
+      "non_protein_grams_per_scoop_median": 9.0,
+      "units_25g_median": 27.0
+    },
+    {
+      "protein_type": "whey-concentrate",
+      "count": 6,
+      "certified": 1,
+      "protein_percent_min": 72.7,
+      "protein_percent_median": 75.4,
+      "protein_percent_max": 83.3,
+      "non_protein_grams_per_scoop_median": 8.0,
+      "units_25g_median": 27.3
+    },
+    {
+      "protein_type": "egg",
+      "count": 1,
+      "certified": 1,
+      "protein_percent_min": 75.0,
+      "protein_percent_median": 75.0,
+      "protein_percent_max": 75.0,
+      "non_protein_grams_per_scoop_median": 5.0,
+      "units_25g_median": 16.3
+    },
+    {
+      "protein_type": "milk-blend",
+      "count": 4,
+      "certified": 3,
+      "protein_percent_min": 45.7,
+      "protein_percent_median": 66.9,
+      "protein_percent_max": 76.2,
+      "non_protein_grams_per_scoop_median": 20.5,
+      "units_25g_median": 20.7
+    }
+  ],
+  "creatine_by_form": [
+    {
+      "form": "powder",
+      "count": 31,
+      "certified": 16,
+      "units_5g_min": 30.0,
+      "units_5g_median": 90.0,
+      "units_5g_max": 200.0
+    },
+    {
+      "form": "capsules",
+      "count": 9,
+      "certified": 3,
+      "units_5g_min": 12.0,
+      "units_5g_median": 30.0,
+      "units_5g_max": 75.0
+    },
+    {
+      "form": "gummies",
+      "count": 3,
+      "certified": 0,
+      "units_5g_min": 18.0,
+      "units_5g_median": 22.5,
+      "units_5g_max": 30.0
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "version": "1.0.0",
+  "as_of": "2026-12-15",
+  "license": "CC-BY-4.0",
+  "source": "https://scoopledger.com/brands/",
+  "brands": [
+    {
+      "brand": "NOW Foods",
+      "brand_slug": "now-foods",
+      "tracked_specs": 15,
+      "categories": [
+        "creatine",
+        "protein"
+      ],
+      "product_lines": [
+        "NOW Foods Sports Creatine Monohydrate",
+        "NOW Foods Sports Whey Protein Isolate",
+        "NOW Foods Sports Creatine Monohydrate Capsules",
+        "NOW Foods Sports Whey Protein Concentrate",
+        "NOW Foods Sports Organic Pea Protein",
+        "NOW Foods Sports Pea Protein",
+        "NOW Foods Sports Soy Protein Isolate",
+        "NOW Foods Sports Sprouted Brown Rice Protein",
+        "NOW Foods Sports Egg White Protein with BCAAs",
+        "NOW Foods Sports Micronized Creatine Monohydrate"
+      ],
+      "certified_specs": 14,
+      "nsf_listed": 0,
+      "informed_sport_listed": 14,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-07",
+      "scoopledger_url": "https://scoopledger.com/brands/now-foods/"
+    },
+    {
+      "brand": "Thorne",
+      "brand_slug": "thorne",
+      "tracked_specs": 5,
+      "categories": [
+        "creatine",
+        "protein"
+      ],
+      "product_lines": [
+        "Thorne Creatine",
+        "Thorne Whey Protein Isolate"
+      ],
+      "certified_specs": 5,
+      "nsf_listed": 5,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-04",
+      "scoopledger_url": "https://scoopledger.com/brands/thorne/"
+    },
+    {
+      "brand": "Sports Research",
+      "brand_slug": "sports-research",
+      "tracked_specs": 4,
+      "categories": [
+        "creatine"
+      ],
+      "product_lines": [
+        "Sports Research Creatine Monohydrate",
+        "Sports Research Micronized Creatine Monohydrate Capsules"
+      ],
+      "certified_specs": 4,
+      "nsf_listed": 0,
+      "informed_sport_listed": 4,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-06",
+      "scoopledger_url": "https://scoopledger.com/brands/sports-research/"
+    },
+    {
+      "brand": "Ascent",
+      "brand_slug": "ascent",
+      "tracked_specs": 2,
+      "categories": [
+        "creatine",
+        "protein"
+      ],
+      "product_lines": [
+        "Ascent Clean Creatine",
+        "Ascent 100% Whey Protein"
+      ],
+      "certified_specs": 2,
+      "nsf_listed": 0,
+      "informed_sport_listed": 2,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-15",
+      "scoopledger_url": "https://scoopledger.com/brands/ascent/"
+    },
+    {
+      "brand": "BPN",
+      "brand_slug": "bpn",
+      "tracked_specs": 2,
+      "categories": [
+        "creatine"
+      ],
+      "product_lines": [
+        "BPN Creatine Monohydrate"
+      ],
+      "certified_specs": 2,
+      "nsf_listed": 2,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-06",
+      "scoopledger_url": "https://scoopledger.com/brands/bpn/"
+    },
+    {
+      "brand": "Klean Athlete",
+      "brand_slug": "klean-athlete",
+      "tracked_specs": 2,
+      "categories": [
+        "creatine",
+        "protein"
+      ],
+      "product_lines": [
+        "Klean Creatine",
+        "Klean Isolate"
+      ],
+      "certified_specs": 2,
+      "nsf_listed": 2,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-11",
+      "scoopledger_url": "https://scoopledger.com/brands/klean-athlete/"
+    },
+    {
+      "brand": "Momentous",
+      "brand_slug": "momentous",
+      "tracked_specs": 2,
+      "categories": [
+        "creatine",
+        "protein"
+      ],
+      "product_lines": [
+        "Momentous Creatine",
+        "Momentous Whey Protein Isolate"
+      ],
+      "certified_specs": 2,
+      "nsf_listed": 2,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-11",
+      "scoopledger_url": "https://scoopledger.com/brands/momentous/"
+    },
+    {
+      "brand": "Muscle Milk",
+      "brand_slug": "muscle-milk",
+      "tracked_specs": 2,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "Muscle Milk Genuine Protein Powder",
+        "Muscle Milk Pro Series Protein Powder"
+      ],
+      "certified_specs": 2,
+      "nsf_listed": 2,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-15",
+      "scoopledger_url": "https://scoopledger.com/brands/muscle-milk/"
+    },
+    {
+      "brand": "Transparent Labs",
+      "brand_slug": "transparent-labs",
+      "tracked_specs": 2,
+      "categories": [
+        "creatine",
+        "protein"
+      ],
+      "product_lines": [
+        "Transparent Labs 100% Grass-Fed Whey Protein Isolate",
+        "Transparent Labs Creatine HMB"
+      ],
+      "certified_specs": 2,
+      "nsf_listed": 2,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-15",
+      "scoopledger_url": "https://scoopledger.com/brands/transparent-labs/"
+    },
+    {
+      "brand": "Garden of Life",
+      "brand_slug": "garden-of-life",
+      "tracked_specs": 2,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "Garden of Life Sport Certified Grass Fed Whey",
+        "Garden of Life RAW Organic Protein"
+      ],
+      "certified_specs": 1,
+      "nsf_listed": 1,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-07",
+      "scoopledger_url": "https://scoopledger.com/brands/garden-of-life/"
+    },
+    {
+      "brand": "SteelFit",
+      "brand_slug": "steelfit",
+      "tracked_specs": 1,
+      "categories": [
+        "creatine"
+      ],
+      "product_lines": [
+        "SteelFit Creatine Monohydrate"
+      ],
+      "certified_specs": 1,
+      "nsf_listed": 0,
+      "informed_sport_listed": 1,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-06",
+      "scoopledger_url": "https://scoopledger.com/brands/steelfit/"
+    },
+    {
+      "brand": "Vega",
+      "brand_slug": "vega",
+      "tracked_specs": 1,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "Vega Protein + Recovery"
+      ],
+      "certified_specs": 1,
+      "nsf_listed": 1,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-11",
+      "scoopledger_url": "https://scoopledger.com/brands/vega/"
+    },
+    {
+      "brand": "Nutricost",
+      "brand_slug": "nutricost",
+      "tracked_specs": 9,
+      "categories": [
+        "creatine",
+        "protein"
+      ],
+      "product_lines": [
+        "Nutricost Creatine Monohydrate",
+        "Nutricost Grass-Fed Whey Protein Isolate",
+        "Nutricost Whey Protein Isolate",
+        "Nutricost Creatine Monohydrate Capsules",
+        "Nutricost Grass-Fed Whey Protein",
+        "Nutricost Whey Protein Concentrate",
+        "Nutricost Casein Protein"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-06",
+      "scoopledger_url": "https://scoopledger.com/brands/nutricost/"
+    },
+    {
+      "brand": "Optimum Nutrition",
+      "brand_slug": "optimum-nutrition",
+      "tracked_specs": 8,
+      "categories": [
+        "creatine",
+        "protein"
+      ],
+      "product_lines": [
+        "Optimum Nutrition Gold Standard 100% Isolate",
+        "Optimum Nutrition Micronized Creatine Powder",
+        "Optimum Nutrition Micronized Creatine Capsules",
+        "Optimum Nutrition Gold Standard 100% Whey Protein"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-06",
+      "scoopledger_url": "https://scoopledger.com/brands/optimum-nutrition/"
+    },
+    {
+      "brand": "ALLMAX",
+      "brand_slug": "allmax",
+      "tracked_specs": 4,
+      "categories": [
+        "creatine",
+        "protein"
+      ],
+      "product_lines": [
+        "ALLMAX Creatine",
+        "ALLMAX Casein-FX",
+        "ALLMAX Creatine Gummies"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-04",
+      "scoopledger_url": "https://scoopledger.com/brands/allmax/"
+    },
+    {
+      "brand": "NutraBio",
+      "brand_slug": "nutrabio",
+      "tracked_specs": 4,
+      "categories": [
+        "creatine"
+      ],
+      "product_lines": [
+        "NutraBio Micronized Creatine Monohydrate"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-07",
+      "scoopledger_url": "https://scoopledger.com/brands/nutrabio/"
+    },
+    {
+      "brand": "Micro Ingredients",
+      "brand_slug": "micro-ingredients",
+      "tracked_specs": 3,
+      "categories": [
+        "creatine",
+        "protein"
+      ],
+      "product_lines": [
+        "Micro Ingredients Creatine Monohydrate Powder",
+        "Micro Ingredients Pea Protein Powder"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-07",
+      "scoopledger_url": "https://scoopledger.com/brands/micro-ingredients/"
+    },
+    {
+      "brand": "Dymatize",
+      "brand_slug": "dymatize",
+      "tracked_specs": 2,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "Dymatize ISO100 Hydrolyzed 100% Whey Protein Isolate"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-15",
+      "scoopledger_url": "https://scoopledger.com/brands/dymatize/"
+    },
+    {
+      "brand": "Isopure",
+      "brand_slug": "isopure",
+      "tracked_specs": 2,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "Isopure Zero Carb Protein Powder"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-15",
+      "scoopledger_url": "https://scoopledger.com/brands/isopure/"
+    },
+    {
+      "brand": "Orgain",
+      "brand_slug": "orgain",
+      "tracked_specs": 2,
+      "categories": [
+        "creatine",
+        "protein"
+      ],
+      "product_lines": [
+        "Orgain Micronized Creatine Monohydrate",
+        "Orgain Organic Protein Powder"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-11",
+      "scoopledger_url": "https://scoopledger.com/brands/orgain/"
+    },
+    {
+      "brand": "Bloom Nutrition",
+      "brand_slug": "bloom-nutrition",
+      "tracked_specs": 1,
+      "categories": [
+        "creatine"
+      ],
+      "product_lines": [
+        "Bloom Nutrition Creatine Monohydrate"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-07",
+      "scoopledger_url": "https://scoopledger.com/brands/bloom-nutrition/"
+    },
+    {
+      "brand": "Body Fortress",
+      "brand_slug": "body-fortress",
+      "tracked_specs": 1,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "Body Fortress Super Advanced Whey Protein"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-15",
+      "scoopledger_url": "https://scoopledger.com/brands/body-fortress/"
+    },
+    {
+      "brand": "Clean Simple Eats",
+      "brand_slug": "clean-simple-eats",
+      "tracked_specs": 1,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "Clean Simple Eats Whey Protein Powder"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-15",
+      "scoopledger_url": "https://scoopledger.com/brands/clean-simple-eats/"
+    },
+    {
+      "brand": "GHOST",
+      "brand_slug": "ghost",
+      "tracked_specs": 1,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "GHOST WHEY Protein Powder"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-15",
+      "scoopledger_url": "https://scoopledger.com/brands/ghost/"
+    },
+    {
+      "brand": "Legion Athletics",
+      "brand_slug": "legion-athletics",
+      "tracked_specs": 1,
+      "categories": [
+        "creatine"
+      ],
+      "product_lines": [
+        "Legion Athletics Creatine Gummies"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-04",
+      "scoopledger_url": "https://scoopledger.com/brands/legion-athletics/"
+    },
+    {
+      "brand": "Levels",
+      "brand_slug": "levels",
+      "tracked_specs": 1,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "Levels Grass Fed Whey Protein Powder"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-04",
+      "scoopledger_url": "https://scoopledger.com/brands/levels/"
+    },
+    {
+      "brand": "Life Extension",
+      "brand_slug": "life-extension",
+      "tracked_specs": 1,
+      "categories": [
+        "creatine"
+      ],
+      "product_lines": [
+        "Life Extension Creatine Capsules"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-07",
+      "scoopledger_url": "https://scoopledger.com/brands/life-extension/"
+    },
+    {
+      "brand": "MaryRuth's",
+      "brand_slug": "maryruths",
+      "tracked_specs": 1,
+      "categories": [
+        "creatine"
+      ],
+      "product_lines": [
+        "MaryRuth's Creatine Gummies"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-04",
+      "scoopledger_url": "https://scoopledger.com/brands/maryruths/"
+    },
+    {
+      "brand": "MuscleTech",
+      "brand_slug": "muscletech",
+      "tracked_specs": 1,
+      "categories": [
+        "creatine"
+      ],
+      "product_lines": [
+        "MuscleTech Platinum 100% Creatine Monohydrate"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-06",
+      "scoopledger_url": "https://scoopledger.com/brands/muscletech/"
+    },
+    {
+      "brand": "Naked Nutrition",
+      "brand_slug": "naked-nutrition",
+      "tracked_specs": 1,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "Naked Whey"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-11",
+      "scoopledger_url": "https://scoopledger.com/brands/naked-nutrition/"
+    },
+    {
+      "brand": "Natural Factors",
+      "brand_slug": "natural-factors",
+      "tracked_specs": 1,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "Natural Factors Whey Factors Grass Fed Whey Protein"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-07",
+      "scoopledger_url": "https://scoopledger.com/brands/natural-factors/"
+    },
+    {
+      "brand": "PEScience",
+      "brand_slug": "pescience",
+      "tracked_specs": 1,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "PEScience Select Protein"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-15",
+      "scoopledger_url": "https://scoopledger.com/brands/pescience/"
+    },
+    {
+      "brand": "Premier Protein",
+      "brand_slug": "premier-protein",
+      "tracked_specs": 1,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "Premier Protein 100% Whey Protein Powder"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-15",
+      "scoopledger_url": "https://scoopledger.com/brands/premier-protein/"
+    },
+    {
+      "brand": "Rule One",
+      "brand_slug": "rule-one",
+      "tracked_specs": 1,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "Rule One R1 Protein Whey Isolate"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-15",
+      "scoopledger_url": "https://scoopledger.com/brands/rule-one/"
+    },
+    {
+      "brand": "RYSE",
+      "brand_slug": "ryse",
+      "tracked_specs": 1,
+      "categories": [
+        "protein"
+      ],
+      "product_lines": [
+        "RYSE Loaded Protein"
+      ],
+      "certified_specs": 0,
+      "nsf_listed": 0,
+      "informed_sport_listed": 0,
+      "usp_listed": 0,
+      "latest_checked_on": "2026-12-15",
+      "scoopledger_url": "https://scoopledger.com/brands/ryse/"
+    }
+  ]
+}
