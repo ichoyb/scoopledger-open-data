@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Please cite the dataset version used.
+type: dataset
+title: ScoopLedger Sports Nutrition Label & Official Certification Dataset
+authors:
+- name: ScoopLedger
+version: 1.1.0
+license: CC-BY-4.0
+url: https://scoopledger.com/audit/
+repository-code: https://github.com/ichoyb/scoopledger-open-data

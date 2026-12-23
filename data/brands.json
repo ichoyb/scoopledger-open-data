@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "as_of": "2026-12-15",
+  "version": "1.1.0",
+  "as_of": "2026-12-24",
   "license": "CC-BY-4.0",
   "source": "https://scoopledger.com/brands/",
   "brands": [
@@ -28,8 +28,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 14,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-07",
-      "scoopledger_url": "https://scoopledger.com/brands/now-foods/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/now-foods/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-07",
+      "oldest_cert_checked_on": "2026-11-29",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Thorne",
@@ -47,8 +51,12 @@
       "nsf_listed": 5,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-04",
-      "scoopledger_url": "https://scoopledger.com/brands/thorne/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/thorne/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-04",
+      "oldest_cert_checked_on": "2026-11-26",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Sports Research",
@@ -65,8 +73,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 4,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-06",
-      "scoopledger_url": "https://scoopledger.com/brands/sports-research/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/sports-research/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-06",
+      "oldest_cert_checked_on": "2026-11-26",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Ascent",
@@ -85,7 +97,11 @@
       "informed_sport_listed": 2,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-15",
-      "scoopledger_url": "https://scoopledger.com/brands/ascent/"
+      "scoopledger_url": "https://scoopledger.com/brands/ascent/",
+      "oldest_label_checked_on": "2026-12-15",
+      "latest_label_checked_on": "2026-12-15",
+      "oldest_cert_checked_on": "2026-12-15",
+      "latest_cert_checked_on": "2026-12-15"
     },
     {
       "brand": "BPN",
@@ -101,8 +117,12 @@
       "nsf_listed": 2,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-06",
-      "scoopledger_url": "https://scoopledger.com/brands/bpn/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/bpn/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-06",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Klean Athlete",
@@ -121,7 +141,11 @@
       "informed_sport_listed": 0,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-11",
-      "scoopledger_url": "https://scoopledger.com/brands/klean-athlete/"
+      "scoopledger_url": "https://scoopledger.com/brands/klean-athlete/",
+      "oldest_label_checked_on": "2026-12-11",
+      "latest_label_checked_on": "2026-12-11",
+      "oldest_cert_checked_on": "2026-12-11",
+      "latest_cert_checked_on": "2026-12-11"
     },
     {
       "brand": "Momentous",
@@ -140,7 +164,11 @@
       "informed_sport_listed": 0,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-11",
-      "scoopledger_url": "https://scoopledger.com/brands/momentous/"
+      "scoopledger_url": "https://scoopledger.com/brands/momentous/",
+      "oldest_label_checked_on": "2026-12-11",
+      "latest_label_checked_on": "2026-12-11",
+      "oldest_cert_checked_on": "2026-12-11",
+      "latest_cert_checked_on": "2026-12-11"
     },
     {
       "brand": "Muscle Milk",
@@ -158,7 +186,11 @@
       "informed_sport_listed": 0,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-15",
-      "scoopledger_url": "https://scoopledger.com/brands/muscle-milk/"
+      "scoopledger_url": "https://scoopledger.com/brands/muscle-milk/",
+      "oldest_label_checked_on": "2026-12-15",
+      "latest_label_checked_on": "2026-12-15",
+      "oldest_cert_checked_on": "2026-12-15",
+      "latest_cert_checked_on": "2026-12-15"
     },
     {
       "brand": "Transparent Labs",
@@ -177,7 +209,11 @@
       "informed_sport_listed": 0,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-15",
-      "scoopledger_url": "https://scoopledger.com/brands/transparent-labs/"
+      "scoopledger_url": "https://scoopledger.com/brands/transparent-labs/",
+      "oldest_label_checked_on": "2026-12-15",
+      "latest_label_checked_on": "2026-12-15",
+      "oldest_cert_checked_on": "2026-12-15",
+      "latest_cert_checked_on": "2026-12-15"
     },
     {
       "brand": "Garden of Life",
@@ -194,8 +230,12 @@
       "nsf_listed": 1,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-07",
-      "scoopledger_url": "https://scoopledger.com/brands/garden-of-life/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/garden-of-life/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-07",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "SteelFit",
@@ -211,8 +251,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 1,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-06",
-      "scoopledger_url": "https://scoopledger.com/brands/steelfit/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/steelfit/",
+      "oldest_label_checked_on": "2026-12-06",
+      "latest_label_checked_on": "2026-12-06",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Vega",
@@ -229,7 +273,11 @@
       "informed_sport_listed": 0,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-11",
-      "scoopledger_url": "https://scoopledger.com/brands/vega/"
+      "scoopledger_url": "https://scoopledger.com/brands/vega/",
+      "oldest_label_checked_on": "2026-12-11",
+      "latest_label_checked_on": "2026-12-11",
+      "oldest_cert_checked_on": "2026-12-11",
+      "latest_cert_checked_on": "2026-12-11"
     },
     {
       "brand": "Nutricost",
@@ -252,8 +300,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-06",
-      "scoopledger_url": "https://scoopledger.com/brands/nutricost/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/nutricost/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-06",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Optimum Nutrition",
@@ -273,8 +325,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-06",
-      "scoopledger_url": "https://scoopledger.com/brands/optimum-nutrition/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/optimum-nutrition/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-06",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "ALLMAX",
@@ -293,8 +349,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-04",
-      "scoopledger_url": "https://scoopledger.com/brands/allmax/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/allmax/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-04",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "NutraBio",
@@ -310,8 +370,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-07",
-      "scoopledger_url": "https://scoopledger.com/brands/nutrabio/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/nutrabio/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-07",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Micro Ingredients",
@@ -329,8 +393,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-07",
-      "scoopledger_url": "https://scoopledger.com/brands/micro-ingredients/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/micro-ingredients/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-07",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Dymatize",
@@ -346,8 +414,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-15",
-      "scoopledger_url": "https://scoopledger.com/brands/dymatize/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/dymatize/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-15",
+      "oldest_cert_checked_on": "2026-12-15",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Isopure",
@@ -363,8 +435,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-15",
-      "scoopledger_url": "https://scoopledger.com/brands/isopure/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/isopure/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-15",
+      "oldest_cert_checked_on": "2026-12-15",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Orgain",
@@ -382,8 +458,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-11",
-      "scoopledger_url": "https://scoopledger.com/brands/orgain/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/orgain/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-11",
+      "oldest_cert_checked_on": "2026-12-11",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Bloom Nutrition",
@@ -399,8 +479,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-07",
-      "scoopledger_url": "https://scoopledger.com/brands/bloom-nutrition/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/bloom-nutrition/",
+      "oldest_label_checked_on": "2026-12-07",
+      "latest_label_checked_on": "2026-12-07",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Body Fortress",
@@ -417,7 +501,11 @@
       "informed_sport_listed": 0,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-15",
-      "scoopledger_url": "https://scoopledger.com/brands/body-fortress/"
+      "scoopledger_url": "https://scoopledger.com/brands/body-fortress/",
+      "oldest_label_checked_on": "2026-12-15",
+      "latest_label_checked_on": "2026-12-15",
+      "oldest_cert_checked_on": "2026-12-15",
+      "latest_cert_checked_on": "2026-12-15"
     },
     {
       "brand": "Clean Simple Eats",
@@ -434,7 +522,11 @@
       "informed_sport_listed": 0,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-15",
-      "scoopledger_url": "https://scoopledger.com/brands/clean-simple-eats/"
+      "scoopledger_url": "https://scoopledger.com/brands/clean-simple-eats/",
+      "oldest_label_checked_on": "2026-12-15",
+      "latest_label_checked_on": "2026-12-15",
+      "oldest_cert_checked_on": "2026-12-15",
+      "latest_cert_checked_on": "2026-12-15"
     },
     {
       "brand": "GHOST",
@@ -451,7 +543,11 @@
       "informed_sport_listed": 0,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-15",
-      "scoopledger_url": "https://scoopledger.com/brands/ghost/"
+      "scoopledger_url": "https://scoopledger.com/brands/ghost/",
+      "oldest_label_checked_on": "2026-12-15",
+      "latest_label_checked_on": "2026-12-15",
+      "oldest_cert_checked_on": "2026-12-15",
+      "latest_cert_checked_on": "2026-12-15"
     },
     {
       "brand": "Legion Athletics",
@@ -467,8 +563,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-04",
-      "scoopledger_url": "https://scoopledger.com/brands/legion-athletics/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/legion-athletics/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-04",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Levels",
@@ -484,8 +584,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-04",
-      "scoopledger_url": "https://scoopledger.com/brands/levels/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/levels/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-04",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Life Extension",
@@ -501,8 +605,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-07",
-      "scoopledger_url": "https://scoopledger.com/brands/life-extension/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/life-extension/",
+      "oldest_label_checked_on": "2026-12-07",
+      "latest_label_checked_on": "2026-12-07",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "MaryRuth's",
@@ -518,8 +626,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-04",
-      "scoopledger_url": "https://scoopledger.com/brands/maryruths/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/maryruths/",
+      "oldest_label_checked_on": "2026-12-04",
+      "latest_label_checked_on": "2026-12-04",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "MuscleTech",
@@ -535,8 +647,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-06",
-      "scoopledger_url": "https://scoopledger.com/brands/muscletech/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/muscletech/",
+      "oldest_label_checked_on": "2026-12-06",
+      "latest_label_checked_on": "2026-12-06",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "Naked Nutrition",
@@ -553,7 +669,11 @@
       "informed_sport_listed": 0,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-11",
-      "scoopledger_url": "https://scoopledger.com/brands/naked-nutrition/"
+      "scoopledger_url": "https://scoopledger.com/brands/naked-nutrition/",
+      "oldest_label_checked_on": "2026-12-11",
+      "latest_label_checked_on": "2026-12-11",
+      "oldest_cert_checked_on": "2026-12-11",
+      "latest_cert_checked_on": "2026-12-11"
     },
     {
       "brand": "Natural Factors",
@@ -569,8 +689,12 @@
       "nsf_listed": 0,
       "informed_sport_listed": 0,
       "usp_listed": 0,
-      "latest_checked_on": "2026-12-07",
-      "scoopledger_url": "https://scoopledger.com/brands/natural-factors/"
+      "latest_checked_on": "2026-12-24",
+      "scoopledger_url": "https://scoopledger.com/brands/natural-factors/",
+      "oldest_label_checked_on": "2026-12-07",
+      "latest_label_checked_on": "2026-12-07",
+      "oldest_cert_checked_on": "2026-12-24",
+      "latest_cert_checked_on": "2026-12-24"
     },
     {
       "brand": "PEScience",
@@ -587,7 +711,11 @@
       "informed_sport_listed": 0,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-15",
-      "scoopledger_url": "https://scoopledger.com/brands/pescience/"
+      "scoopledger_url": "https://scoopledger.com/brands/pescience/",
+      "oldest_label_checked_on": "2026-12-15",
+      "latest_label_checked_on": "2026-12-15",
+      "oldest_cert_checked_on": "2026-12-15",
+      "latest_cert_checked_on": "2026-12-15"
     },
     {
       "brand": "Premier Protein",
@@ -604,7 +732,11 @@
       "informed_sport_listed": 0,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-15",
-      "scoopledger_url": "https://scoopledger.com/brands/premier-protein/"
+      "scoopledger_url": "https://scoopledger.com/brands/premier-protein/",
+      "oldest_label_checked_on": "2026-12-15",
+      "latest_label_checked_on": "2026-12-15",
+      "oldest_cert_checked_on": "2026-12-15",
+      "latest_cert_checked_on": "2026-12-15"
     },
     {
       "brand": "Rule One",
@@ -621,7 +753,11 @@
       "informed_sport_listed": 0,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-15",
-      "scoopledger_url": "https://scoopledger.com/brands/rule-one/"
+      "scoopledger_url": "https://scoopledger.com/brands/rule-one/",
+      "oldest_label_checked_on": "2026-12-15",
+      "latest_label_checked_on": "2026-12-15",
+      "oldest_cert_checked_on": "2026-12-15",
+      "latest_cert_checked_on": "2026-12-15"
     },
     {
       "brand": "RYSE",
@@ -638,7 +774,11 @@
       "informed_sport_listed": 0,
       "usp_listed": 0,
       "latest_checked_on": "2026-12-15",
-      "scoopledger_url": "https://scoopledger.com/brands/ryse/"
+      "scoopledger_url": "https://scoopledger.com/brands/ryse/",
+      "oldest_label_checked_on": "2026-12-15",
+      "latest_label_checked_on": "2026-12-15",
+      "oldest_cert_checked_on": "2026-12-15",
+      "latest_cert_checked_on": "2026-12-15"
     }
   ]
 }

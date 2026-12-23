@@ -1,0 +1,11 @@
+category,kind,count,certified,standard_unit_grams,standard_units_median,protein_percent_min,protein_percent_median,protein_percent_max,non_protein_grams_per_serving_median
+creatine,powder,31,16,5,90,,,,
+creatine,capsules,9,3,5,30,,,,
+creatine,gummies,3,0,5,22.5,,,,
+protein,whey-isolate,16,6,25,28.1,69.5,82,89.7,5
+protein,casein,2,0,25,28.9,75.8,79.5,83.3,6.5
+protein,plant,10,7,25,21.6,58.3,75.9,83.3,6
+protein,whey-blend,7,1,25,27,66.7,75.8,77.4,9
+protein,whey-concentrate,6,1,25,27.3,72.7,75.4,83.3,8
+protein,egg,1,1,25,16.3,75,75,75,5
+protein,milk-blend,4,3,25,20.7,45.7,66.9,76.2,20.5

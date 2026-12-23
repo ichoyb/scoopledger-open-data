@@ -1,94 +1,55 @@
 # ScoopLedger Open Sports Nutrition Dataset
 
-Public, price-free dataset of normalized Supplement Facts label metrics and dated official third-party certification registry lookups for US creatine and protein powder specifications, published by [ScoopLedger](https://scoopledger.com/).
+Compare US creatine and protein powder labels by pack size, flavor and normalized ingredient content. Follow each specification through dated lookups in NSF Certified for Sport, Informed Sport and USP Verified.
 
-- **Version**: `1.0.0` (as of `2026-12-15`)
-- **Coverage**: `89` active specifications (`43` creatine, `46` protein powder) across `35` brands
-- **Official Registry Listings**: `38` of `89` (`42.7%`) — `17` in NSF Certified for Sport, `21` in Informed Sport, `0` in USP Verified
-- **License**: [CC-BY-4.0](LICENSE)
-- **Live Interactive Ledgers**:
-  - [Full Creatine Ledger](https://scoopledger.com/creatine/compare/) · [Full Protein Ledger](https://scoopledger.com/protein/compare/)
-  - [Third-Party Certification Ledger](https://scoopledger.com/certifications/) · [Brand Verification Directory](https://scoopledger.com/brands/)
-  - [2026 Label & Certification Audit](https://scoopledger.com/audit/) · [Free Supplement Label Calculator](https://scoopledger.com/calculator/)
-  - [Verification Methodology](https://scoopledger.com/methodology/)
+Start with [specifications.csv](data/specifications.csv) for a spreadsheet or [specifications.json](data/specifications.json) for nested evidence. The [audit summary](data/audit_summary.json) gives the snapshot date, sample size and program totals. See the [field dictionary](data/fields.json) for units, keys and missing values.
 
----
+## What a row means
 
-## Files
+One specification represents a particular product, form, flavor and package. Multiple sizes can match the same registry entry. Counts describe the tracked sample, and a brand may have both matching and unmatched specifications. Use individual check dates when comparing observations across products.
 
-| Path | Description |
-| --- | --- |
-| `data/specifications.csv` | Flat table of all `89` verified specifications (normalized 5 g creatine / 25 g protein units, protein %, non-protein grams/scoop, label source URL, dated NSF/Informed Sport/USP checks, and ScoopLedger brand page URL). |
-| `data/specifications.json` | Typed JSON representation of `data/specifications.csv` including exact `search_term` strings used for `not_found` lookups. |
-| `data/brands.csv` / `data/brands.json` | Brand-level rollup across all `35` tracked brands with product lines, certification counts by program, and latest check date. |
-| `data/audit_summary.json` | Aggregate label math medians and certification rates by program, category, protein type, and creatine form (mirrors [scoopledger.com/audit/](https://scoopledger.com/audit/)). |
-| `schema/specifications.schema.json` | JSON Schema (Draft 2020-12) for `data/specifications.json`. |
+| Files | Unit of observation | How to use them |
+| --- | --- | --- |
+| [Specifications CSV](data/specifications.csv) · [JSON](data/specifications.json) | One specification | Compare label values and latest results. Join on `spec_id`. |
+| [Registry checks](data/certification_checks.csv) | One specification, program and batch | Inspect queries, observation dates and official links, including repeat checks. |
+| [Observed changes](data/certification_changes.csv) | Two successive checks with different results | Look up both batch IDs in the checks table. A header alone means there are no observed transitions. |
+| [Brands CSV](data/brands.csv) · [JSON](data/brands.json) | One brand | Compare coverage and the range of label and registry dates. Join on `brand_slug`. |
+| [Category benchmarks](data/category_benchmarks.csv) | One creatine form or protein type | Compare groups with their sample sizes and medians. |
 
----
+### Interpreting registry checks
 
-## Key Calculations
+A `listed` result links to a matching public entry observed on the check date. A `not_found` result records a completed search without a match for that query. It cannot establish that a product lacks certification or that a prior certification was withdrawn. A change in search terms or registry coverage can also change what is found.
 
-All figures are computed directly from official brand-site product pages or [NIH DSLD](https://dsld.od.nih.gov/) Supplement Facts labels — never from retailer listings:
+Checks are planned monthly. `as_of` is the most recent label or registry observation in the snapshot. For the oldest current check within a brand, use `oldest_cert_checked_on`. Batches on the same day follow numeric suffix order, with the unsuffixed batch first. Each snapshot includes the history for the specifications in that snapshot.
 
-- **Creatine in 5 g units** = `(creatine_grams_per_serving × servings_per_container) / 5`
-- **Protein in 25 g units** = `(net_weight_grams × protein_grams_per_serving / serving_size_grams) / 25`
-- **Protein %** = `(protein_grams_per_serving / serving_size_grams) × 100`
-- **Non-protein grams per serving** = `serving_size_grams - protein_grams_per_serving`
+### Label calculations and identifiers
 
-### Official Certification Semantics
+The label source is the brand or the [NIH Dietary Supplement Label Database](https://dsld.od.nih.gov/). Barcode evidence has a separate source. `nih_dsld_id` identifies a label source, while `gtin_nih_dsld_id` identifies a barcode reference. In JSON the latter is stored within each item in `gtins`. Read GTINs as text to preserve leading zeroes. An empty field means the value is unavailable or does not apply.
 
-Each specification is checked individually (matching exact product, size, flavor, and form) directly against three public registries:
+- **Creatine units** = grams per serving × servings per container ÷ 5.
+- **Protein units** = net weight in grams × protein grams per serving ÷ serving weight in grams ÷ 25.
+- **Protein percentage** = 100 × protein grams per serving ÷ serving weight in grams.
+- **Non-protein grams** = serving weight in grams − protein grams per serving.
 
-1. **NSF Certified for Sport** (`nsfsport.com`)
-2. **Informed Sport** (`sport.wetestyoutrust.com`)
-3. **USP Verified** (`quality-supplements.org`)
+These units are for comparing label quantities. Nothing here is medical advice.
 
-- `listed`: the specification appeared in the program's public directory on `checked_on` (`official_url` links to the public listing).
-- `not_found`: the specification did not appear in the program's public directory for `search_term` on `checked_on`.
+## Example
 
----
-
-## Quick Start
-
-### Python (`pandas`)
+Use Python's standard library from the repository root to list the last NSF observations for creatine powders.
 
 ```python
-import pandas as pd
+import csv
 
-df = pd.read_csv("data/specifications.csv")
-protein = df[df["category"] == "protein"].sort_values("protein_percent", ascending=False)
-print(protein[["brand", "product_line", "protein_percent", "nsf_status", "informed_sport_status"]].head(10))
+with open("data/specifications.csv", encoding="utf-8", newline="") as stream:
+    for row in csv.DictReader(stream):
+        if row["category"] == "creatine" and row["kind"] == "powder":
+            print(row["spec_id"], row["nsf_checked_on"], row["nsf_status"], row["nsf_url"])
 ```
 
-### Command line (`jq`)
+## Reproducibility and attribution
 
-```bash
-jq '.specifications[] | select(.certifications.nsf_certified_for_sport.status == "listed") | {brand, product_line, category}' data/specifications.json
-```
+Use a [tagged release](https://github.com/ichoyb/scoopledger-open-data/releases) to reproduce an analysis. See the [JSON Schema](schema/specifications.schema.json) and [SHA-256 checksums](SHA256SUMS). Run `shasum -a 256 -c SHA256SUMS` from the repository root to check the files.
 
----
+The dataset excludes retailer offers, ratings, product images and affiliate links. See the [verification methodology](https://scoopledger.com/methodology/) and the [interactive audit](https://scoopledger.com/audit/).
 
-## Scope & Boundaries
-
-- **No commercial data**: This dataset contains **no prices, no stock status, no customer ratings, no product images, and no affiliate links**.
-- **No health or efficacy claims**: Only verifiable Supplement Facts math and dated public registry records are published.
-- **Nothing here is medical advice.**
-
----
-
-## Attribution & Citation
-
-Licensed under [Creative Commons Attribution 4.0 International (CC-BY-4.0)](LICENSE). If you use or reference this dataset in research, articles, benchmarks, or tools, please attribute **ScoopLedger** with a link to `https://scoopledger.com/`.
-
-```bibtex
-@dataset{scoopledger_open_dataset_2026,
-  author       = {{ScoopLedger}},
-  title        = {ScoopLedger Open Sports Nutrition Label and Official Certification Dataset},
-  year         = {2026},
-  version      = {1.0.0},
-  publisher    = {AIJI Tech},
-  url          = {https://scoopledger.com/audit/}
-}
-```
-
-Operated by [AIJI Tech](https://aiji-tech.com). Questions or label corrections: `hello@scoopledger.com`.
+Published by [ScoopLedger](https://scoopledger.com/), operated by [AIJI Tech](https://aiji-tech.com). Licensed under [CC BY 4.0](LICENSE). Please credit ScoopLedger, identify the [dataset version](CITATION.cff), link to the license and describe any changes. Send corrections with a specification ID and source link to [hello@scoopledger.com](mailto:hello@scoopledger.com).

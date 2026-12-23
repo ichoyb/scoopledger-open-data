@@ -1,90 +1,439 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "ScoopLedger Open Specifications Dataset",
-  "type": "object",
+  "$defs": {
+    "Barcode": {
+      "additionalProperties": false,
+      "properties": {
+        "gtin14": {
+          "pattern": "^0[0-9]{13}$",
+          "title": "Gtin14",
+          "type": "string"
+        },
+        "evidence": {
+          "enum": [
+            "nih_dsld",
+            "usda_fdc",
+            "brand_site"
+          ],
+          "title": "Evidence",
+          "type": "string"
+        },
+        "evidence_url": {
+          "pattern": "^https://[^\\s/]+(?:/[^\\s]*)?$",
+          "title": "Evidence Url",
+          "type": "string"
+        },
+        "nih_dsld_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Nih Dsld Id"
+        }
+      },
+      "required": [
+        "gtin14",
+        "evidence",
+        "evidence_url",
+        "nih_dsld_id"
+      ],
+      "title": "Barcode",
+      "type": "object"
+    },
+    "Facts": {
+      "additionalProperties": false,
+      "properties": {
+        "active_grams_per_serving": {
+          "title": "Active Grams Per Serving",
+          "type": "number"
+        },
+        "serving_size_grams": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Serving Size Grams"
+        },
+        "servings_per_container": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Servings Per Container"
+        },
+        "net_weight_grams": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Net Weight Grams"
+        },
+        "standard_unit_grams": {
+          "title": "Standard Unit Grams",
+          "type": "integer"
+        },
+        "standard_units_per_container": {
+          "title": "Standard Units Per Container",
+          "type": "number"
+        },
+        "protein_percent": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Protein Percent"
+        },
+        "non_protein_grams_per_serving": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Non Protein Grams Per Serving"
+        },
+        "micronized": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Micronized"
+        },
+        "unflavored": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Unflavored"
+        },
+        "grass_fed": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Grass Fed"
+        },
+        "source_url": {
+          "pattern": "^https://[^\\s/]+(?:/[^\\s]*)?$",
+          "title": "Source Url",
+          "type": "string"
+        },
+        "checked_on": {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "title": "Checked On",
+          "type": "string"
+        }
+      },
+      "required": [
+        "active_grams_per_serving",
+        "serving_size_grams",
+        "servings_per_container",
+        "net_weight_grams",
+        "standard_unit_grams",
+        "standard_units_per_container",
+        "protein_percent",
+        "non_protein_grams_per_serving",
+        "micronized",
+        "unflavored",
+        "grass_fed",
+        "source_url",
+        "checked_on"
+      ],
+      "title": "Facts",
+      "type": "object"
+    },
+    "Listings": {
+      "additionalProperties": false,
+      "properties": {
+        "official_listings_count": {
+          "maximum": 3,
+          "minimum": 0,
+          "title": "Official Listings Count",
+          "type": "integer"
+        },
+        "nsf_certified_for_sport": {
+          "$ref": "#/$defs/Lookup"
+        },
+        "informed_sport": {
+          "$ref": "#/$defs/Lookup"
+        },
+        "usp_verified": {
+          "$ref": "#/$defs/Lookup"
+        }
+      },
+      "required": [
+        "official_listings_count",
+        "nsf_certified_for_sport",
+        "informed_sport",
+        "usp_verified"
+      ],
+      "title": "Listings",
+      "type": "object"
+    },
+    "Lookup": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "listed",
+            "not_found"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "checked_on": {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "title": "Checked On",
+          "type": "string"
+        },
+        "search_term": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Search Term"
+        },
+        "official_url": {
+          "pattern": "^https://[^\\s/]+(?:/[^\\s]*)?$",
+          "title": "Official Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "checked_on",
+        "search_term",
+        "official_url"
+      ],
+      "title": "Lookup",
+      "type": "object"
+    },
+    "Specification": {
+      "additionalProperties": false,
+      "properties": {
+        "spec_id": {
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "title": "Spec Id",
+          "type": "string"
+        },
+        "brand": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Brand",
+          "type": "string"
+        },
+        "brand_slug": {
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "title": "Brand Slug",
+          "type": "string"
+        },
+        "product_line": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Product Line",
+          "type": "string"
+        },
+        "label_name": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Label Name",
+          "type": "string"
+        },
+        "category": {
+          "enum": [
+            "creatine",
+            "protein"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "kind": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Kind",
+          "type": "string"
+        },
+        "net_content": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Net Content",
+          "type": "string"
+        },
+        "label_facts": {
+          "$ref": "#/$defs/Facts"
+        },
+        "certifications": {
+          "$ref": "#/$defs/Listings"
+        },
+        "scoopledger_brand_url": {
+          "pattern": "^https://[^\\s/]+(?:/[^\\s]*)?$",
+          "title": "Scoopledger Brand Url",
+          "type": "string"
+        },
+        "flavor": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Flavor",
+          "type": "string"
+        },
+        "package_size": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Package Size",
+          "type": "string"
+        },
+        "nih_dsld_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Nih Dsld Id"
+        },
+        "gtins": {
+          "items": {
+            "$ref": "#/$defs/Barcode"
+          },
+          "title": "Gtins",
+          "type": "array"
+        }
+      },
+      "required": [
+        "spec_id",
+        "brand",
+        "brand_slug",
+        "product_line",
+        "label_name",
+        "category",
+        "kind",
+        "net_content",
+        "label_facts",
+        "certifications",
+        "scoopledger_brand_url",
+        "flavor",
+        "package_size",
+        "nih_dsld_id",
+        "gtins"
+      ],
+      "title": "Specification",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "dataset": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Dataset",
+      "type": "string"
+    },
+    "version": {
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-rc\\.[0-9]+)?$",
+      "title": "Version",
+      "type": "string"
+    },
+    "as_of": {
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "title": "As Of",
+      "type": "string"
+    },
+    "license": {
+      "const": "CC-BY-4.0",
+      "title": "License",
+      "type": "string"
+    },
+    "source": {
+      "pattern": "^https://[^\\s/]+(?:/[^\\s]*)?$",
+      "title": "Source",
+      "type": "string"
+    },
+    "methodology_url": {
+      "pattern": "^https://[^\\s/]+(?:/[^\\s]*)?$",
+      "title": "Methodology Url",
+      "type": "string"
+    },
+    "audit_url": {
+      "pattern": "^https://[^\\s/]+(?:/[^\\s]*)?$",
+      "title": "Audit Url",
+      "type": "string"
+    },
+    "counts": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "title": "Counts",
+      "type": "object"
+    },
+    "disclaimer": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Disclaimer",
+      "type": "string"
+    },
+    "specifications": {
+      "items": {
+        "$ref": "#/$defs/Specification"
+      },
+      "minItems": 1,
+      "title": "Specifications",
+      "type": "array"
+    }
+  },
   "required": [
     "dataset",
     "version",
     "as_of",
     "license",
     "source",
+    "methodology_url",
+    "audit_url",
     "counts",
+    "disclaimer",
     "specifications"
   ],
-  "properties": {
-    "dataset": {
-      "type": "string"
-    },
-    "version": {
-      "type": "string"
-    },
-    "as_of": {
-      "type": "string",
-      "format": "date"
-    },
-    "license": {
-      "type": "string",
-      "const": "CC-BY-4.0"
-    },
-    "source": {
-      "type": "string",
-      "format": "uri"
-    },
-    "counts": {
-      "type": "object"
-    },
-    "specifications": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": [
-          "spec_id",
-          "brand",
-          "brand_slug",
-          "product_line",
-          "label_name",
-          "category",
-          "kind",
-          "net_content",
-          "label_facts",
-          "certifications",
-          "scoopledger_brand_url"
-        ],
-        "properties": {
-          "spec_id": {
-            "type": "string"
-          },
-          "brand": {
-            "type": "string"
-          },
-          "brand_slug": {
-            "type": "string"
-          },
-          "product_line": {
-            "type": "string"
-          },
-          "label_name": {
-            "type": "string"
-          },
-          "category": {
-            "type": "string",
-            "enum": [
-              "creatine",
-              "protein"
-            ]
-          },
-          "kind": {
-            "type": "string"
-          },
-          "net_content": {
-            "type": "string"
-          },
-          "scoopledger_brand_url": {
-            "type": "string",
-            "format": "uri"
-          }
-        }
-      }
-    }
-  }
+  "title": "Dataset",
+  "type": "object"
 }
